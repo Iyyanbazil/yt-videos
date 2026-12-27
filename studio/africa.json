@@ -1,0 +1,685 @@
+[
+{
+"t": 0.12,
+"e": 2.268,
+"text": "Which US state is closest to Africa?",
+"cap": [
+[
+0.11,
+"Which US state"
+],
+[
+0.99,
+"is closest to"
+],
+[
+1.66,
+"Africa?"
+]
+],
+"w": [
+[
+0.11,
+"which"
+],
+[
+0.3,
+"us(2)"
+],
+[
+0.65,
+"state"
+],
+[
+0.99,
+"is"
+],
+[
+1.13,
+"closest"
+],
+[
+1.6,
+"to(3)"
+],
+[
+1.66,
+"africa(3)"
+]
+]
+},
+{
+"t": 2.768,
+"e": 4.89,
+"text": "Florida? Nope. Not even close.",
+"cap": [
+[
+2.778,
+"Florida?"
+],
+[
+3.388,
+"Nope."
+],
+[
+3.898,
+"Not even close."
+]
+],
+"w": [
+[
+2.78,
+"florida"
+],
+[
+3.39,
+"nope"
+],
+[
+3.9,
+"not"
+],
+[
+4.12,
+"even"
+],
+[
+4.33,
+"close"
+]
+]
+},
+{
+"t": 5.14,
+"e": 7.485,
+"text": "North Carolina? Warmer, but still wrong.",
+"cap": [
+[
+5.14,
+"North Carolina?"
+],
+[
+6.31,
+"Warmer,"
+],
+[
+6.7,
+"but still wrong."
+]
+],
+"w": [
+[
+5.14,
+"north"
+],
+[
+5.36,
+"carolina"
+],
+[
+6.31,
+"warmer"
+],
+[
+6.7,
+"but"
+],
+[
+6.85,
+"still"
+],
+[
+7.12,
+"wrong"
+]
+]
+},
+{
+"t": 7.835,
+"e": 10.403,
+"text": "It's Maine. Yes, lobster and snow Maine.",
+"cap": [
+[
+7.835,
+"It's Maine."
+],
+[
+8.595,
+"Yes,"
+],
+[
+8.935,
+"lobster and snow"
+],
+[
+9.985,
+"Maine."
+]
+],
+"w": [
+[
+7.83,
+"it's"
+],
+[
+7.98,
+"maine"
+],
+[
+8.6,
+"yes"
+],
+[
+8.94,
+"lobster"
+],
+[
+9.57,
+"and"
+],
+[
+9.68,
+"snow"
+],
+[
+9.98,
+"maine"
+]
+]
+},
+{
+"t": 10.623,
+"e": 15.622,
+"text": "From Quoddy Head, it's about 3,150 miles to the coast of Morocco.",
+"cap": [
+[
+10.623,
+"From Quoddy Head,"
+],
+[
+11.873,
+"it's about 3,150"
+],
+[
+13.793,
+"miles to the"
+],
+[
+14.463,
+"coast of Morocco."
+]
+],
+"w": [
+[
+10.62,
+"from"
+],
+[
+10.79,
+"quality"
+],
+[
+11.1,
+"head"
+],
+[
+11.87,
+"it's"
+],
+[
+12.01,
+"about"
+],
+[
+12.3,
+"thirty"
+],
+[
+12.71,
+"one"
+],
+[
+12.94,
+"hundred(2)"
+],
+[
+13.36,
+"and"
+],
+[
+13.47,
+"fifty"
+],
+[
+13.79,
+"miles(2)"
+],
+[
+14.29,
+"to(3)"
+],
+[
+14.38,
+"the"
+],
+[
+14.46,
+"coast"
+],
+[
+14.91,
+"of"
+],
+[
+14.98,
+"morocco"
+]
+]
+},
+{
+"t": 15.842,
+"e": 19.836,
+"text": "From Florida, the nearest bit of Africa is more like 4,000.",
+"cap": [
+[
+15.842,
+"From Florida,"
+],
+[
+16.902,
+"the nearest bit"
+],
+[
+17.552,
+"of Africa is"
+],
+[
+18.432,
+"more like 4,000."
+]
+],
+"w": [
+[
+15.84,
+"from"
+],
+[
+15.99,
+"florida"
+],
+[
+16.9,
+"the(2)"
+],
+[
+16.99,
+"nearest"
+],
+[
+17.41,
+"bit"
+],
+[
+17.55,
+"of"
+],
+[
+17.65,
+"africa(3)"
+],
+[
+18.22,
+"is"
+],
+[
+18.43,
+"more"
+],
+[
+18.69,
+"like"
+],
+[
+18.92,
+"four"
+],
+[
+19.26,
+"thousand(2)"
+]
+]
+},
+{
+"t": 20.186,
+"e": 23.903,
+"text": "Here's why. The East Coast doesn't run straight down. It leans.",
+"cap": [
+[
+20.166,
+"Here's why."
+],
+[
+21.066,
+"The East Coast"
+],
+[
+21.806,
+"doesn't run straight"
+],
+[
+22.656,
+"down."
+],
+[
+23.176,
+"It leans."
+]
+],
+"w": [
+[
+20.17,
+"here's"
+],
+[
+20.38,
+"why"
+],
+[
+21.07,
+"the(2)"
+],
+[
+21.23,
+"east"
+],
+[
+21.47,
+"coast"
+],
+[
+21.81,
+"doesn't(2)"
+],
+[
+22.05,
+"run"
+],
+[
+22.28,
+"straight"
+],
+[
+22.66,
+"down"
+],
+[
+23.18,
+"it"
+],
+[
+23.31,
+"leans"
+]
+]
+},
+{
+"t": 24.123,
+"e": 27.445,
+"text": "Florida's Atlantic beaches sit right below Pittsburgh.",
+"cap": [
+[
+24.123,
+"Florida's Atlantic beaches"
+],
+[
+25.963,
+"sit right below"
+],
+[
+26.833,
+"Pittsburgh."
+]
+],
+"w": [
+[
+24.12,
+"florida's(3)"
+],
+[
+24.61,
+"atlantic"
+],
+[
+25.13,
+"beaches(2)"
+],
+[
+25.96,
+"sit"
+],
+[
+26.2,
+"right"
+],
+[
+26.55,
+"below"
+],
+[
+26.83,
+"pittsburgh"
+]
+]
+},
+{
+"t": 27.665,
+"e": 30.126,
+"text": "Maine sticks out 13 degrees farther east.",
+"cap": [
+[
+27.665,
+"Maine sticks out"
+],
+[
+28.415,
+"13 degrees farther"
+],
+[
+29.655,
+"east."
+]
+],
+"w": [
+[
+27.66,
+"maine"
+],
+[
+27.92,
+"sticks"
+],
+[
+28.23,
+"out"
+],
+[
+28.41,
+"thirteen"
+],
+[
+28.86,
+"degrees"
+],
+[
+29.26,
+"farther"
+],
+[
+29.65,
+"east"
+]
+]
+},
+{
+"t": 30.346,
+"e": 36.113,
+"text": "And Africa reaches up to meet it. That part of Morocco is level with Charleston, South Carolina.",
+"cap": [
+[
+30.346,
+"And Africa reaches"
+],
+[
+31.346,
+"up to meet"
+],
+[
+31.846,
+"it."
+],
+[
+32.426,
+"That part of"
+],
+[
+32.906,
+"Morocco is level"
+],
+[
+33.986,
+"with Charleston,"
+],
+[
+35.056,
+"South Carolina."
+]
+],
+"w": [
+[
+30.35,
+"and"
+],
+[
+30.44,
+"africa(3)"
+],
+[
+30.88,
+"reaches(2)"
+],
+[
+31.35,
+"up"
+],
+[
+31.49,
+"to(3)"
+],
+[
+31.6,
+"meet"
+],
+[
+31.85,
+"it"
+],
+[
+32.43,
+"that(2)"
+],
+[
+32.59,
+"part"
+],
+[
+32.83,
+"of"
+],
+[
+32.91,
+"morocco"
+],
+[
+33.56,
+"is"
+],
+[
+33.68,
+"level"
+],
+[
+33.99,
+"with(2)"
+],
+[
+34.17,
+"charleston"
+],
+[
+35.06,
+"south"
+],
+[
+35.42,
+"carolina"
+]
+]
+},
+{
+"t": 36.463,
+"e": 38.774,
+"text": "So, be honest. What was your first guess?",
+"cap": [
+[
+36.473,
+"So,"
+],
+[
+36.673,
+"be honest."
+],
+[
+37.633,
+"What was your"
+],
+[
+37.973,
+"first guess?"
+]
+],
+"w": [
+[
+36.47,
+"so"
+],
+[
+36.67,
+"be"
+],
+[
+36.85,
+"honest"
+],
+[
+37.63,
+"what"
+],
+[
+37.78,
+"was(2)"
+],
+[
+37.87,
+"your(2)"
+],
+[
+37.97,
+"first"
+],
+[
+38.31,
+"guess"
+]
+]
+}
+]

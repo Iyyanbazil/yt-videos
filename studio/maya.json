@@ -1,0 +1,726 @@
+[
+{
+"t": 0.12,
+"e": 4.066,
+"text": "A student found a lost Maya city on, like, page 16 of Google.",
+"cap": [
+[
+0.12,
+"A student found"
+],
+[
+0.78,
+"a lost Maya"
+],
+[
+1.54,
+"city on,"
+],
+[
+2.07,
+"like,"
+],
+[
+2.64,
+"page 16 of"
+],
+[
+3.6,
+"Google."
+]
+],
+"w": [
+[
+0.12,
+"a"
+],
+[
+0.15,
+"student"
+],
+[
+0.51,
+"found"
+],
+[
+0.78,
+"a"
+],
+[
+0.81,
+"lost"
+],
+[
+1.23,
+"maya"
+],
+[
+1.54,
+"city"
+],
+[
+1.84,
+"on(2)"
+],
+[
+2.07,
+"like"
+],
+[
+2.64,
+"page"
+],
+[
+2.97,
+"sixteen"
+],
+[
+3.48,
+"of"
+],
+[
+3.6,
+"google"
+]
+]
+},
+{
+"t": 4.416,
+"e": 10.082,
+"text": "In 2013, a forest project in Mexico scanned the jungle from a plane, with lasers.",
+"cap": [
+[
+4.416,
+"In 2013,"
+],
+[
+5.666,
+"a forest project"
+],
+[
+6.766,
+"in Mexico scanned"
+],
+[
+7.776,
+"the jungle from"
+],
+[
+8.466,
+"a plane,"
+],
+[
+9.296,
+"with lasers."
+]
+],
+"w": [
+[
+4.42,
+"in"
+],
+[
+4.49,
+"twenty(2)"
+],
+[
+4.77,
+"thirteen"
+],
+[
+5.67,
+"a"
+],
+[
+5.73,
+"forest(2)"
+],
+[
+6.26,
+"project"
+],
+[
+6.77,
+"in"
+],
+[
+6.85,
+"mexico"
+],
+[
+7.4,
+"scanned"
+],
+[
+7.78,
+"the"
+],
+[
+7.85,
+"jungle"
+],
+[
+8.29,
+"from"
+],
+[
+8.47,
+"a"
+],
+[
+8.51,
+"plane"
+],
+[
+9.3,
+"with(2)"
+],
+[
+9.44,
+"lasers"
+]
+]
+},
+{
+"t": 10.302,
+"e": 12.896,
+"text": "They were studying trees, not looking for ruins.",
+"cap": [
+[
+10.292,
+"They were studying"
+],
+[
+10.882,
+"trees,"
+],
+[
+11.662,
+"not looking for"
+],
+[
+12.282,
+"ruins."
+]
+],
+"w": [
+[
+10.29,
+"they"
+],
+[
+10.35,
+"were"
+],
+[
+10.45,
+"studying"
+],
+[
+10.88,
+"trees"
+],
+[
+11.66,
+"not"
+],
+[
+11.87,
+"looking"
+],
+[
+12.14,
+"for(2)"
+],
+[
+12.28,
+"ruins"
+]
+]
+},
+{
+"t": 13.116,
+"e": 16.761,
+"text": "Years later, he found that data online, and looked under the trees.",
+"cap": [
+[
+13.106,
+"Years later,"
+],
+[
+13.786,
+"he found that"
+],
+[
+14.416,
+"data online,"
+],
+[
+15.566,
+"and looked under"
+],
+[
+16.056,
+"the trees."
+]
+],
+"w": [
+[
+13.11,
+"years(2)"
+],
+[
+13.39,
+"later"
+],
+[
+13.79,
+"he"
+],
+[
+13.92,
+"found"
+],
+[
+14.24,
+"that(2)"
+],
+[
+14.42,
+"data"
+],
+[
+14.67,
+"online"
+],
+[
+15.57,
+"and(2)"
+],
+[
+15.7,
+"looked"
+],
+[
+15.93,
+"under"
+],
+[
+16.06,
+"the"
+],
+[
+16.13,
+"trees"
+]
+]
+},
+{
+"t": 17.261,
+"e": 17.942,
+"text": "Pyramids.",
+"cap": [
+[
+17.241,
+"Pyramids."
+]
+],
+"w": [
+[
+17.24,
+"pyramids"
+]
+]
+},
+{
+"t": 18.242,
+"e": 18.854,
+"text": "Plazas.",
+"cap": [
+[
+18.232,
+"Plazas."
+]
+],
+"w": [
+[
+18.23,
+"plazas"
+]
+]
+},
+{
+"t": 19.154,
+"e": 19.975,
+"text": "A ball court.",
+"cap": [
+[
+19.164,
+"A ball court."
+]
+],
+"w": [
+[
+19.16,
+"a"
+],
+[
+19.2,
+"ball"
+],
+[
+19.49,
+"court"
+]
+]
+},
+{
+"t": 20.225,
+"e": 21.356,
+"text": "Even a reservoir.",
+"cap": [
+[
+20.235,
+"Even a reservoir."
+]
+],
+"w": [
+[
+20.23,
+"even"
+],
+[
+20.48,
+"a"
+],
+[
+20.57,
+"reservoir"
+]
+]
+},
+{
+"t": 21.706,
+"e": 24.988,
+"text": "The survey held more than 6,700 ancient structures.",
+"cap": [
+[
+21.686,
+"The survey held"
+],
+[
+22.436,
+"more than 6,700"
+],
+[
+24.126,
+"ancient structures."
+]
+],
+"w": [
+[
+21.69,
+"the"
+],
+[
+21.75,
+"survey"
+],
+[
+22.18,
+"held"
+],
+[
+22.44,
+"more"
+],
+[
+22.72,
+"than(2)"
+],
+[
+22.94,
+"sixty"
+],
+[
+23.39,
+"seven"
+],
+[
+23.72,
+"hundred(2)"
+],
+[
+24.13,
+"ancient"
+],
+[
+24.49,
+"structures"
+]
+]
+},
+{
+"t": 25.208,
+"e": 30.222,
+"text": "They named it Valeriana. By their estimate, 30 to 50 thousand people lived there.",
+"cap": [
+[
+25.198,
+"They named it"
+],
+[
+25.758,
+"Valeriana."
+],
+[
+26.998,
+"By their estimate,"
+],
+[
+28.058,
+"30 to 50"
+],
+[
+28.858,
+"thousand people lived"
+],
+[
+29.948,
+"there."
+]
+],
+"w": [
+[
+25.2,
+"they"
+],
+[
+25.3,
+"named"
+],
+[
+25.64,
+"it"
+],
+[
+25.76,
+"valerie"
+],
+[
+26.24,
+"anna"
+],
+[
+27.0,
+"by"
+],
+[
+27.13,
+"their"
+],
+[
+27.34,
+"estimate"
+],
+[
+28.06,
+"thirty"
+],
+[
+28.42,
+"to(3)"
+],
+[
+28.52,
+"fifty"
+],
+[
+28.86,
+"thousand(2)"
+],
+[
+29.32,
+"people"
+],
+[
+29.67,
+"lived"
+],
+[
+29.95,
+"there"
+]
+]
+},
+{
+"t": 30.442,
+"e": 36.364,
+"text": "And it was barely hidden. A highway runs close by, and people had farmed among the ruins for years.",
+"cap": [
+[
+30.432,
+"And it was"
+],
+[
+30.722,
+"barely hidden."
+],
+[
+31.982,
+"A highway runs"
+],
+[
+32.782,
+"close by,"
+],
+[
+33.782,
+"and people had"
+],
+[
+34.372,
+"farmed among the"
+],
+[
+35.132,
+"ruins for years."
+]
+],
+"w": [
+[
+30.43,
+"and(2)"
+],
+[
+30.52,
+"it"
+],
+[
+30.58,
+"was(2)"
+],
+[
+30.72,
+"barely"
+],
+[
+31.11,
+"hidden"
+],
+[
+31.98,
+"a"
+],
+[
+32.02,
+"highway"
+],
+[
+32.47,
+"runs"
+],
+[
+32.78,
+"close"
+],
+[
+33.11,
+"by"
+],
+[
+33.78,
+"and"
+],
+[
+33.92,
+"people"
+],
+[
+34.26,
+"had"
+],
+[
+34.37,
+"farmed"
+],
+[
+34.82,
+"among"
+],
+[
+35.06,
+"the"
+],
+[
+35.13,
+"ruins"
+],
+[
+35.61,
+"for(2)"
+],
+[
+35.74,
+"years(2)"
+]
+]
+},
+{
+"t": 36.714,
+"e": 38.959,
+"text": "So, what else is waiting on page 16?",
+"cap": [
+[
+36.724,
+"So,"
+],
+[
+36.954,
+"what else is"
+],
+[
+37.604,
+"waiting on page"
+],
+[
+38.464,
+"16?"
+]
+],
+"w": [
+[
+36.72,
+"so"
+],
+[
+36.95,
+"what"
+],
+[
+37.18,
+"else"
+],
+[
+37.47,
+"is"
+],
+[
+37.6,
+"waiting"
+],
+[
+37.99,
+"on(2)"
+],
+[
+38.13,
+"page"
+],
+[
+38.46,
+"sixteen"
+]
+]
+}
+]

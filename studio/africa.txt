@@ -1,0 +1,11 @@
+Which US state is closest to Africa?||.5
+Florida? Nope. Not even close.||.25
+North Carolina? Warmer, but still wrong.||.35
+It's Maine. Yes, lobster and snow Maine.
+From Kwoddy Head, it's about thirty-one hundred and fifty miles to the coast of Morocco.|From Quoddy Head, it's about 3,150 miles to the coast of Morocco.
+From Florida, the nearest bit of Africa is more like four thousand.|From Florida, the nearest bit of Africa is more like 4,000.|.35
+Here's why. The East Coast doesn't run straight down. It leans.
+Florida's Atlantic beaches sit right below Pittsburgh.
+Maine sticks out thirteen degrees farther east.|Maine sticks out 13 degrees farther east.
+And Africa reaches up to meet it. That part of Morocco is level with Charleston, South Carolina.||.35
+So, be honest. What was your first guess?||.6

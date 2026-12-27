@@ -6,3 +6,6 @@ studio/*.wav
 studio/out.mp4
 studio/sheet.jpg
 __pycache__/
+studio/states.json
+studio/*_out.mp4
+studio/*_sheet.jpg
