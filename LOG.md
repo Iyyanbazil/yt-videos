@@ -1,5 +1,13 @@
 | Publish date (Karachi) | Type | Topic | Title | Metricool id |
 |---|---|---|---|---|
-| 2026-12-28 22:00 | Short | Country superpowers | Every Country Has a Superpower 🌍 What's Yours? | 488575000 |
+| 2026-12-28 22:00 | Short | Country superpowers | Every Country Has a Superpower 🌍 What's Yours? | 488579253 |
+| 2026-12-29 22:00 | Short | Lost Maya city Valeriana (laser scan) | The Lost Maya City Found on Page 16 of Google | 488616578 |
+| 2026-12-30 22:00 | Short | US state closest to Africa (globe quiz) | Which US State Is Closest to Africa? (Not Florida) | 488616598 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
+
+29 Dec sources: cambridge.org Antiquity "Running out of empty space" (2013 forest survey, 6,764 structures, plazas, ball court, reservoir), smithsonianmag.com and stonecenter.tulane.edu (highway, farming), iflscience.com and BBC Mundo via 24horas.cl (page 16, 30,000 to 50,000 estimate).
+30 Dec sources: sciencealert.com (Maine 3,154 miles; Florida 4,085), own check on Natural Earth data (Maine 3,157; Florida 3,949, so narrated as "more like 4,000"; El Beddouza and Charleston both near 32.6 to 32.8 N; Florida's east tip and Pittsburgh both 80.0 W).
+
+Run notes
+- 27 Dec 2026: made two Shorts because only 28 Dec was covered. Metricool still had no video stats. The first post's id changed to 488579253 when it was edited. YouTube rules checked: realistic AI needs disclosure, clearly animated maps do not; next weekly check due 3 Jan 2027.
