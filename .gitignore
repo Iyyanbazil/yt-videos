@@ -1,0 +1,8 @@
+node_modules/
+studio/*.onnx
+studio/*.bin
+studio/world.json
+studio/*.wav
+studio/out.mp4
+studio/sheet.jpg
+__pycache__/
