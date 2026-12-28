@@ -1,12 +1,12 @@
 # Animio daily playbook
 
 Channel: YouTube @Animio0000. Audience: US viewers, English. Format: animated map and geography facts.
-Metricool brand id 9327577, timezone Asia/Karachi. Short slot: 22:00 Karachi (noon US Eastern).
+Metricool brand id 9327577, timezone Asia/Karachi. Short slots: see "Upload time test" below.
 
 ## Each run
 1. Read LOG.md and LEARNINGS.md. Get scheduled posts for the next 3 days. Never schedule two Shorts for one date and never repeat a topic.
-2. Choose the target date: the earliest 22:00 slot with no Short, starting today if it is before 21:00 Karachi. Keep up to 3 days scheduled ahead as a buffer: make one Short per run, or two when fewer than 2 future days are covered. If 3 days are already covered, only update stats and the log.
-3. Pull Metricool YouTube "all videos" stats (YTVV02, 06, 07, 08, 09, 11, 12, 17). If rows exist, compare average view duration, likes, comments and shares by topic and format, and update LEARNINGS.md. Do not draw conclusions from a few views. Lean towards what holds attention, and keep about 1 in 4 videos as a new idea.
+2. Choose the target date: the earliest US Eastern date with no Short, starting today if its slot is more than an hour away. Count dates in US Eastern time, one Short per date, and take the slot from the upload time test. Keep up to 3 days scheduled ahead as a buffer: make one Short per run, or two when fewer than 2 future days are covered. If 3 days are already covered, only update stats and the log.
+3. Do the "Learn from every upload" steps below and update STATS.csv and LEARNINGS.md. Do not draw conclusions from a few views. Lean towards what holds attention, and keep about 1 in 4 videos as a new idea.
 4. Pick a topic (BACKLOG.md, or a better one) and write an original script with a real angle: a surprise, a reason or a comparison, not a bare list. Vary structure, opening, length and visuals from the last 5 videos. Same brand look is fine; same template with swapped names is not.
 5. Check every fact with at least one reliable source found by web search. Put sources in the description. Unconfirmed claims, legends and open theories are allowed only when the narration AND on-screen text say so ("legend says", "not confirmed", "historians disagree"), and the title does not state them as fact. Never use a claim known to be false, and never use the label for claims about real living people, health, safety, disasters, elections or current events.
 6. Narration first: Kokoro voice (see studio/vo.py), natural speed 1.0 to 1.15. Time the visuals and captions to the measured audio, not the other way round.
@@ -14,6 +14,25 @@ Metricool brand id 9327577, timezone Asia/Karachi. Short slot: 22:00 Karachi (no
 8. Check still frames from every scene: no clipped, overlapping or misspelled text, right country highlighted, numbers match the script. Check length, audio loudness and that narration does not overlap.
 9. Commit to videos/, push, then schedule through Metricool with the raw.githubusercontent.com link.
 10. Record date, topic, title, sources and Metricool post id in LOG.md and push.
+
+## Learn from every upload
+Every run, before choosing a topic:
+1. Pull Metricool "all videos" stats (YTVV02, 06, 07, 08, 09, 11, 12, 17), and separately country (YTDP01, 02), traffic source (YTTS01, 02) and channel totals (YTEV01, 02, 05). Different groups go in separate requests.
+2. Append one row per published video to STATS.csv while it is up to 8 days old, then once at about 28 days. Never fill a missing number with a guess: leave it blank.
+3. For each video that reaches 7 days, add a verdict line to LEARNINGS.md: topic, hook style, length, slot, weekday, views, percent watched (average view duration / length), likes, comments, shares, and one thing to repeat or change.
+4. Compare videos only at the same age. Judge first by percent watched, then shares and comments, then views.
+5. Say in LOG.md which learning shaped today's video. If there is not enough data yet, say so.
+
+## Upload time test
+Rotate Shorts through three US Eastern slots by publish date: A 12:00, B 16:00, C 19:00. In Karachi (winter time) that is A 22:00 the same day, B 02:00 the next day, C 05:00 the next day. 28 to 31 December 2026 are all A. From 1 January 2027 the order is B, C, A, repeating. From 14 March 2027 US clocks move forward, so each slot is one hour earlier in Karachi.
+- Draw no conclusion until each slot has at least 4 videos that are 7 days old. Then compare median 7-day views, and check that weekday or one viral topic is not the real cause.
+- If one slot's median is at least 25% higher, use it for 2 of every 3 Shorts and keep testing the others with the rest. If not, call it no clear difference and keep rotating.
+- YouTube says publish time is not known to affect long-term performance, so topic, hook and percent watched matter more. Never delay a good video for the clock.
+
+## US audience
+- Hook, wording and examples for a viewer in the United States: American spelling, miles, feet, acres and Fahrenheit, month before day, comparisons to US places and things.
+- Aim for about half of the Shorts on a US place or with a direct US link. Use US holidays and seasons when they fit the topic truthfully.
+- Metricool gives followers by country, not views by country. The US share of views is only visible in YouTube Studio (Audience, Geography). Use it when the user provides it, and never estimate it.
 
 ## Hold rule
 The user is away until about 27 January 2027 and wants steady daily progress. If something fails, fix it, or switch to a simpler topic, so the day still gets a video. Retry a failed upload once. Leave a day empty only if no version passes the checks, and say why in LOG.md. Never publish a broken video or one that may break YouTube's rules just to fill a day.
@@ -30,7 +49,7 @@ Compare the finished video, title, description and tags with YouTube's Community
 - Private information in this public repository.
 
 ## Long videos
-From 4 January 2027: Monday, Wednesday and Friday, 03:00 Karachi the next day (5 PM US Eastern). 1920x1080, 6 to 10 minutes, own thumbnail, file under 95 MB. One clear question answered in depth, with varied scenes. Skip the day if it cannot be done well.
+From 4 January 2027: Monday, Wednesday and Friday (US Eastern dates). Publish at 17:00 US Eastern (03:00 Karachi the next day) when that date's Short is in slot A, and at 12:00 US Eastern (22:00 Karachi) when it is in slot B or C, so the two are hours apart. 1920x1080, 6 to 10 minutes, own thumbnail, file under 95 MB. One clear question answered in depth, with varied scenes. Skip the day if it cannot be done well.
 
 ## YouTube post settings
 type short or video, privacy public, category EDUCATION, madeForKids false, isAiGeneratedContent false for clearly animated maps.
