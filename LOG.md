@@ -3,6 +3,7 @@
 | 2026-12-28 22:00 | Short | Country superpowers | Every Country Has a Superpower 🌍 What's Yours? | 488579253 |
 | 2026-12-29 22:00 | Short | Lost Maya city Valeriana (laser scan) | The Lost Maya City Found on Page 16 of Google | 488616578 |
 | 2026-12-30 22:00 | Short | US state closest to Africa (globe quiz) | Which US State Is Closest to Africa? (Not Florida) | 488616598 |
+| 2026-12-31 22:00 | Short | Pheasant Island (France/Spain swap) | This Island Switches Countries Every 6 Months | 489548321 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
@@ -11,3 +12,6 @@ Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org
 
 Run notes
 - 27 Dec 2026: made two Shorts because only 28 Dec was covered. Metricool still had no video stats. The first post's id changed to 488579253 when it was edited. YouTube rules checked: realistic AI needs disclosure, clearly animated maps do not; next weekly check due 3 Jan 2027.
+- 28 Dec 2026: 28, 29 and 30 Dec were already scheduled, so made one Short for 31 Dec. Metricool still had no video stats (no rows). Rules check for this video: original cartoon animation, no AI label needed. The public channel page could not be opened from this run, so channel notices were not checked.
+
+31 Dec sources: connexionfrance.com (swap dates, 24 meetings, war from 1635 to 1659, treaties of 1856 and 1901, closed to the public), euronews.com and hola.com (dates, 200 m long, no pheasants), amusingplanet.com (closed, distance to each bank, royal wedding), Wikipedia (1.69 acres, population 0). Football field 1.32 acres is 360 x 160 ft. Not used because only one source had it: Spain keeping the island for two years during Covid.
