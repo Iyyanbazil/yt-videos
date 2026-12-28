@@ -23,6 +23,13 @@ Every run, before choosing a topic:
 4. Compare videos only at the same age. Judge first by percent watched, then shares and comments, then views.
 5. Say in LOG.md which learning shaped today's video. If there is not enough data yet, say so.
 
+## Get better every day
+- Each Short must improve one named thing over the last one: hook, pacing, map detail, motion, sound effects, voice delivery or ending. Write it in LOG.md as "Improved today: ...".
+- Before publishing, watch the frames as a stranger would and score hook, clarity, visual variety, motion and ending from 1 to 5. Fix anything under 4 while time allows.
+- Something meaningful should change on screen every 2 to 3 seconds. No scene layout may be reused from the last 3 videos without a clear change.
+- Put reusable improvements in studio/kit.py so later videos start from a better base.
+- If percent watched stays flat or falls over 10 videos that are 7 days old, change the format, not only the topic, and tell the user.
+
 ## Upload time test
 Rotate Shorts through three US Eastern slots by publish date: A 12:00, B 16:00, C 19:00. In Karachi (winter time) that is A 22:00 the same day, B 02:00 the next day, C 05:00 the next day. 28 to 31 December 2026 are all A. From 1 January 2027 the order is B, C, A, repeating. From 14 March 2027 US clocks move forward, so each slot is one hour earlier in Karachi.
 - Draw no conclusion until each slot has at least 4 videos that are 7 days old. Then compare median 7-day views, and check that weekday or one viral topic is not the real cause.
