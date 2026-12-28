@@ -30,6 +30,17 @@ Every run, before choosing a topic:
 - Put reusable improvements in studio/kit.py so later videos start from a better base.
 - If percent watched stays flat or falls over 10 videos that are 7 days old, change the format, not only the topic, and tell the user.
 
+## Variety (so videos never look templated)
+The user asked on 28 December 2026 for clear variety, including video Claude generates itself.
+Every Short gets one visual style and one story format. Never repeat the style of the last 3 videos or the format of the last 2. Record both in LOG.md run notes and in STATS.csv (style in topic_type as "topic/style", format in hook_style).
+- Styles: flat map; cut-paper; 3D low-poly terrain or globe (three.js, see studio/three_example.js); 3D diorama (Blender through pip install bpy, CPU rendering); hand-drawn sketch on paper; old atlas or parchment; night map with lights; blueprint or cross-section; pixel or retro game map; animated cartoon scene.
+- Formats: quiz; countdown; mystery story; myth check; "what if you walked or drove it"; one place through time; side-by-side comparison; a journey in one unbroken camera move; one strange object or border explained.
+- At least 1 Short in 4 uses generated 3D or character scenes for most of its length, not a map.
+- Also change the opening line, colour palette, music style, caption style, length and closing. Do not end every video with a question.
+- Used so far: 28 Dec flat map/list; 29 Dec 3D-look jungle scan/mystery story; 30 Dec flat map to globe/quiz; 31 Dec cut-paper/strange border explained.
+- Before publishing, compare the new frames with the last 5 videos. If a stranger would think it is the same video with new words, change it.
+- Generated scenes must look clearly animated. If any scene looks realistic, set the AI label. No paid video generators.
+
 ## Upload time test
 Rotate Shorts through three US Eastern slots by publish date: A 12:00, B 16:00, C 19:00. In Karachi (winter time) that is A 22:00 the same day, B 02:00 the next day, C 05:00 the next day. 28 to 31 December 2026 are all A. From 1 January 2027 the order is B, C, A, repeating. From 14 March 2027 US clocks move forward, so each slot is one hour earlier in Karachi.
 - Draw no conclusion until each slot has at least 4 videos that are 7 days old. Then compare median 7-day views, and check that weekday or one viral topic is not the real cause.
