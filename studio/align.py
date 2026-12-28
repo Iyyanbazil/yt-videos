@@ -3,7 +3,7 @@ import sys,json,re,numpy as np,soundfile as sf
 from pocketsphinx import Decoder
 import cv2
 a,sr=sf.read(sys.argv[1]);T=json.load(open(sys.argv[2]))
-NUM={'2013,':'twenty thirteen','3,150':'thirty one hundred and fifty','4,000.':'four thousand','13':'thirteen','16':'sixteen','16?':'sixteen','6,700':'sixty seven hundred','30':'thirty','50':'fifty'}
+NUM={'1st,':'first','1659,':'sixteen fifty nine','24-year':'twenty four year','24':'twenty four','2013,':'twenty thirteen','3,150':'thirty one hundred and fifty','4,000.':'four thousand','13':'thirteen','16':'sixteen','16?':'sixteen','6,700':'sixty seven hundred','30':'thirty','50':'fifty'}
 ALT={'quoddy':'quality','valeriana':'valerie anna','lidar':'lie dar'}
 for r in T:
     x=a[int(max(0,r['t']-.1)*sr):int((r['e']+.1)*sr)];n=int(len(x)*16000/sr);y=np.interp(np.arange(n)*sr/16000,np.arange(len(x)),x);pcm=(y*30000).astype('<i2').tobytes()

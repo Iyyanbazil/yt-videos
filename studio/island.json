@@ -1,0 +1,730 @@
+[
+{
+"t": 0.12,
+"e": 3.229,
+"text": "Every February 1st, this island switches countries.",
+"cap": [
+[
+0.12,
+"Every February 1st,"
+],
+[
+1.52,
+"this island switches"
+],
+[
+2.58,
+"countries."
+]
+],
+"w": [
+[
+0.12,
+"every(2)"
+],
+[
+0.33,
+"february(2)"
+],
+[
+0.81,
+"first"
+],
+[
+1.52,
+"this"
+],
+[
+1.77,
+"island"
+],
+[
+2.19,
+"switches"
+],
+[
+2.58,
+"countries"
+]
+]
+},
+{
+"t": 3.379,
+"e": 5.487,
+"text": "And every August 1st, it switches back.",
+"cap": [
+[
+3.379,
+"And every August"
+],
+[
+4.139,
+"1st,"
+],
+[
+4.649,
+"it switches back."
+]
+],
+"w": [
+[
+3.38,
+"and"
+],
+[
+3.48,
+"every(2)"
+],
+[
+3.75,
+"august(2)"
+],
+[
+4.14,
+"first"
+],
+[
+4.65,
+"it"
+],
+[
+4.8,
+"switches"
+],
+[
+5.19,
+"back"
+]
+]
+},
+{
+"t": 5.837,
+"e": 9.102,
+"text": "Meet Pheasant Island, in a river between France and Spain.",
+"cap": [
+[
+5.837,
+"Meet Pheasant Island,"
+],
+[
+7.177,
+"in a river"
+],
+[
+7.657,
+"between France and"
+],
+[
+8.597,
+"Spain."
+]
+],
+"w": [
+[
+5.84,
+"meet"
+],
+[
+6.04,
+"pheasant"
+],
+[
+6.43,
+"island"
+],
+[
+7.18,
+"in"
+],
+[
+7.27,
+"a"
+],
+[
+7.3,
+"river"
+],
+[
+7.66,
+"between"
+],
+[
+7.99,
+"france"
+],
+[
+8.47,
+"and"
+],
+[
+8.6,
+"spain"
+]
+]
+},
+{
+"t": 9.252,
+"e": 11.663,
+"text": "It's only a little bigger than a football field.",
+"cap": [
+[
+9.252,
+"It's only a"
+],
+[
+9.832,
+"little bigger than"
+],
+[
+10.652,
+"a football field."
+]
+],
+"w": [
+[
+9.25,
+"it's"
+],
+[
+9.37,
+"only"
+],
+[
+9.78,
+"a"
+],
+[
+9.83,
+"little"
+],
+[
+10.08,
+"bigger"
+],
+[
+10.49,
+"than"
+],
+[
+10.65,
+"a"
+],
+[
+10.69,
+"football"
+],
+[
+11.16,
+"field"
+]
+]
+},
+{
+"t": 11.963,
+"e": 14.771,
+"text": "Spain runs it for six months. Then France does.",
+"cap": [
+[
+11.963,
+"Spain runs it"
+],
+[
+12.693,
+"for six months."
+],
+[
+13.533,
+"Then France does."
+]
+],
+"w": [
+[
+11.96,
+"spain"
+],
+[
+12.36,
+"runs"
+],
+[
+12.62,
+"it"
+],
+[
+12.69,
+"for(2)"
+],
+[
+12.82,
+"six"
+],
+[
+13.09,
+"months"
+],
+[
+13.53,
+"then"
+],
+[
+13.93,
+"france"
+],
+[
+14.34,
+"does"
+]
+]
+},
+{
+"t": 15.121,
+"e": 19.808,
+"text": "Why? In 1659, the two kingdoms were ending a 24-year war.",
+"cap": [
+[
+15.121,
+"Why?"
+],
+[
+15.551,
+"In 1659,"
+],
+[
+17.141,
+"the two kingdoms"
+],
+[
+17.901,
+"were ending a"
+],
+[
+18.511,
+"24-year war."
+]
+],
+"w": [
+[
+15.12,
+"why"
+],
+[
+15.55,
+"in"
+],
+[
+15.65,
+"sixteen"
+],
+[
+16.12,
+"fifty"
+],
+[
+16.44,
+"nine"
+],
+[
+17.14,
+"the"
+],
+[
+17.23,
+"two"
+],
+[
+17.46,
+"kingdoms"
+],
+[
+17.9,
+"were"
+],
+[
+18.08,
+"ending"
+],
+[
+18.43,
+"a"
+],
+[
+18.51,
+"twenty(2)"
+],
+[
+18.88,
+"four"
+],
+[
+19.2,
+"year"
+],
+[
+19.36,
+"war"
+]
+]
+},
+{
+"t": 20.008,
+"e": 23.52,
+"text": "They needed neutral ground. So they met here. 24 times.",
+"cap": [
+[
+20.008,
+"They needed neutral"
+],
+[
+20.758,
+"ground."
+],
+[
+21.378,
+"So they met"
+],
+[
+21.858,
+"here."
+],
+[
+22.338,
+"24 times."
+]
+],
+"w": [
+[
+20.01,
+"they"
+],
+[
+20.07,
+"needed(2)"
+],
+[
+20.4,
+"neutral"
+],
+[
+20.76,
+"ground"
+],
+[
+21.38,
+"so"
+],
+[
+21.52,
+"they"
+],
+[
+21.62,
+"met"
+],
+[
+21.86,
+"here"
+],
+[
+22.34,
+"twenty(2)"
+],
+[
+22.61,
+"four"
+],
+[
+22.89,
+"times"
+]
+]
+},
+{
+"t": 23.77,
+"e": 25.423,
+"text": "The peace came with a royal wedding.",
+"cap": [
+[
+23.75,
+"The peace came"
+],
+[
+24.39,
+"with a royal"
+],
+[
+25.0,
+"wedding."
+]
+],
+"w": [
+[
+23.75,
+"the"
+],
+[
+23.81,
+"peace"
+],
+[
+24.11,
+"came"
+],
+[
+24.39,
+"with"
+],
+[
+24.51,
+"a"
+],
+[
+24.54,
+"royal"
+],
+[
+25.0,
+"wedding"
+]
+]
+},
+{
+"t": 25.673,
+"e": 28.386,
+"text": "And the island? They never picked one owner. They share it.",
+"cap": [
+[
+25.663,
+"And the island?"
+],
+[
+26.353,
+"They never picked"
+],
+[
+27.243,
+"one owner."
+],
+[
+27.753,
+"They share it."
+]
+],
+"w": [
+[
+25.66,
+"and"
+],
+[
+25.75,
+"the(2)"
+],
+[
+25.86,
+"island"
+],
+[
+26.35,
+"they"
+],
+[
+26.68,
+"never"
+],
+[
+26.92,
+"picked"
+],
+[
+27.24,
+"one"
+],
+[
+27.4,
+"owner"
+],
+[
+27.75,
+"they"
+],
+[
+27.89,
+"share"
+],
+[
+28.3,
+"it"
+]
+]
+},
+{
+"t": 28.736,
+"e": 31.639,
+"text": "Nobody lives there. Usually, you can't even visit.",
+"cap": [
+[
+28.736,
+"Nobody lives there."
+],
+[
+30.146,
+"Usually,"
+],
+[
+30.686,
+"you can't even"
+],
+[
+31.306,
+"visit."
+]
+],
+"w": [
+[
+28.74,
+"nobody"
+],
+[
+29.12,
+"lives(2)"
+],
+[
+29.56,
+"there"
+],
+[
+30.15,
+"usually(2)"
+],
+[
+30.69,
+"you"
+],
+[
+30.81,
+"can't"
+],
+[
+31.08,
+"even"
+],
+[
+31.31,
+"visit"
+]
+]
+},
+{
+"t": 31.889,
+"e": 33.534,
+"text": "And the pheasants? There aren't any.",
+"cap": [
+[
+31.879,
+"And the pheasants?"
+],
+[
+32.659,
+"There aren't any."
+]
+],
+"w": [
+[
+31.88,
+"and"
+],
+[
+31.97,
+"the"
+],
+[
+32.03,
+"pheasants"
+],
+[
+32.66,
+"there"
+],
+[
+32.95,
+"aren't(2)"
+],
+[
+33.25,
+"any"
+]
+]
+},
+{
+"t": 33.934,
+"e": 36.85,
+"text": "So, without looking it up, whose turn is it right now?",
+"cap": [
+[
+33.944,
+"So,"
+],
+[
+34.134,
+"without looking it"
+],
+[
+34.914,
+"up,"
+],
+[
+35.454,
+"whose turn is"
+],
+[
+36.134,
+"it right now?"
+]
+],
+"w": [
+[
+33.94,
+"so"
+],
+[
+34.13,
+"without(2)"
+],
+[
+34.46,
+"looking"
+],
+[
+34.78,
+"it"
+],
+[
+34.91,
+"up"
+],
+[
+35.45,
+"whose"
+],
+[
+35.64,
+"turn"
+],
+[
+36.0,
+"is"
+],
+[
+36.13,
+"it"
+],
+[
+36.2,
+"right"
+],
+[
+36.47,
+"now"
+]
+]
+}
+]
