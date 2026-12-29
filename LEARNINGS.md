@@ -18,3 +18,11 @@ None yet. First one is due 4 January 2027.
 # Data status
 - 29 December 2026: the first new Short had been live about 16 hours. Metricool showed 13 subscribers and no rows for single videos, so there is nothing to conclude yet.
 - 29 December 2026, vidIQ (linked by the user, reads YouTube Analytics): 1 to 29 December showed 46 views across 11 older videos, too few to conclude anything. The 28 December Short is not in the data yet, because YouTube's numbers run a few days late.
+
+# What works for other map channels (vidIQ breakout search, 29 December 2026)
+These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
+- "Why almost nobody lives in ...": Middle of USA 1.3M views in a month (channel with 25K subscribers, 536x), Western Australia 1.5M (same channel), Northern California 209K (809 subscribers, 815x), Alaska 129K (355 subscribers), Wyoming 50K (3.5K subscribers, 101x).
+- Countries or states resized, or fitted inside each other: sized by population 506K, 376K and 236K (channels with 2K to 8K subscribers), how many countries fit inside the USA 84K in two days (752 subscribers).
+- "Does your state have this?" 600K (108K subscribers).
+- Most of the strong ones run 6 to 15 minutes, ask one clear question and use a place Americans know. Small channels can break out with these.
+- Many near-copies already exist, so use the demand but bring a new angle and real research.

@@ -70,7 +70,11 @@ Compare the finished video, title, description and tags with YouTube's Community
 - Changing channel settings, deleting videos, spending money, or posting anywhere except this channel.
 - Private information in this public repository.
 
+## One niche
+The user confirmed on 29 December 2026: stay in one niche, geography told with animated maps (places, borders, why people live where they do, land and history behind a map). Do not drift into general facts, news or other subjects. Variety means style and story format, not subject.
+
 ## Long videos
+Use the "Planned long videos" list in BACKLOG.md first, in order.
 From 4 January 2027: Monday, Wednesday and Friday (US Eastern dates). Publish at 17:00 US Eastern (03:00 Karachi the next day) when that date's Short is in slot A, and at 12:00 US Eastern (22:00 Karachi) when it is in slot B or C, so the two are hours apart. 1920x1080, 6 to 10 minutes, own thumbnail, file under 95 MB. One clear question answered in depth, with varied scenes. Skip the day if it cannot be done well.
 
 ## YouTube post settings
