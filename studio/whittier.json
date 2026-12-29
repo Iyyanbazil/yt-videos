@@ -1,0 +1,793 @@
+[
+{
+"t": 0.12,
+"e": 2.585,
+"text": "Nearly this whole town lives in one building.",
+"cap": [
+[
+0.12,
+"Nearly this whole"
+],
+[
+0.84,
+"town lives in"
+],
+[
+1.94,
+"one building."
+]
+],
+"w": [
+[
+0.12,
+"nearly"
+],
+[
+0.42,
+"this"
+],
+[
+0.61,
+"whole"
+],
+[
+0.84,
+"town"
+],
+[
+1.42,
+"lives(2)"
+],
+[
+1.85,
+"in"
+],
+[
+1.94,
+"one"
+],
+[
+2.21,
+"building"
+]
+]
+},
+{
+"t": 2.785,
+"e": 5.09,
+"text": "And the only road in goes straight through a mountain.",
+"cap": [
+[
+2.775,
+"And the only"
+],
+[
+3.305,
+"road in goes"
+],
+[
+3.955,
+"straight through a"
+],
+[
+4.585,
+"mountain."
+]
+],
+"w": [
+[
+2.77,
+"and"
+],
+[
+2.87,
+"the(2)"
+],
+[
+2.95,
+"only"
+],
+[
+3.31,
+"road"
+],
+[
+3.65,
+"in"
+],
+[
+3.77,
+"goes"
+],
+[
+3.96,
+"straight"
+],
+[
+4.33,
+"through"
+],
+[
+4.55,
+"a"
+],
+[
+4.58,
+"mountain"
+]
+]
+},
+{
+"t": 5.39,
+"e": 8.409,
+"text": "Two and a half miles. One lane. Shared with trains.",
+"cap": [
+[
+5.39,
+"Two and a"
+],
+[
+5.67,
+"half miles."
+],
+[
+6.67,
+"One lane."
+],
+[
+7.33,
+"Shared with trains."
+]
+],
+"w": [
+[
+5.39,
+"two"
+],
+[
+5.55,
+"and"
+],
+[
+5.64,
+"a"
+],
+[
+5.67,
+"half"
+],
+[
+5.92,
+"miles(2)"
+],
+[
+6.67,
+"one"
+],
+[
+6.96,
+"lane"
+],
+[
+7.33,
+"shared"
+],
+[
+7.67,
+"with(2)"
+],
+[
+7.82,
+"trains"
+]
+]
+},
+{
+"t": 8.689,
+"e": 12.706,
+"text": "At night, the gates close. Miss the last opening, and you wait until morning.",
+"cap": [
+[
+8.689,
+"At night,"
+],
+[
+9.049,
+"the gates close."
+],
+[
+10.289,
+"Miss the last"
+],
+[
+10.999,
+"opening,"
+],
+[
+11.499,
+"and you wait"
+],
+[
+11.989,
+"until morning."
+]
+],
+"w": [
+[
+8.69,
+"at"
+],
+[
+8.78,
+"night"
+],
+[
+9.05,
+"the"
+],
+[
+9.15,
+"gates"
+],
+[
+9.46,
+"close"
+],
+[
+10.29,
+"miss"
+],
+[
+10.49,
+"the"
+],
+[
+10.57,
+"last"
+],
+[
+11.0,
+"opening"
+],
+[
+11.5,
+"and"
+],
+[
+11.61,
+"you"
+],
+[
+11.73,
+"wait"
+],
+[
+11.99,
+"until"
+],
+[
+12.26,
+"morning"
+]
+]
+},
+{
+"t": 12.986,
+"e": 16.91,
+"text": "On the other side: Whittier, Alaska. Population, 272.",
+"cap": [
+[
+12.966,
+"On the other"
+],
+[
+13.346,
+"side:"
+],
+[
+14.066,
+"Whittier,"
+],
+[
+14.426,
+"Alaska."
+],
+[
+15.126,
+"Population,"
+],
+[
+15.906,
+"272."
+]
+],
+"w": [
+[
+12.97,
+"on(2)"
+],
+[
+13.08,
+"the(2)"
+],
+[
+13.18,
+"other"
+],
+[
+13.35,
+"side"
+],
+[
+14.07,
+"witty"
+],
+[
+14.27,
+"her"
+],
+[
+14.43,
+"alaska"
+],
+[
+15.13,
+"population"
+],
+[
+15.91,
+"two"
+],
+[
+16.16,
+"seventy"
+],
+[
+16.63,
+"two"
+]
+]
+},
+{
+"t": 17.21,
+"e": 21.212,
+"text": "The Army finished this building in 1957. 14 floors.",
+"cap": [
+[
+17.2,
+"The Army finished"
+],
+[
+17.98,
+"this building in"
+],
+[
+18.64,
+"1957."
+],
+[
+20.11,
+"14 floors."
+]
+],
+"w": [
+[
+17.2,
+"the(2)"
+],
+[
+17.3,
+"army"
+],
+[
+17.62,
+"finished"
+],
+[
+17.98,
+"this"
+],
+[
+18.15,
+"building"
+],
+[
+18.54,
+"in"
+],
+[
+18.64,
+"nineteen"
+],
+[
+19.04,
+"fifty"
+],
+[
+19.34,
+"seven"
+],
+[
+20.11,
+"fourteen"
+],
+[
+20.57,
+"floors"
+]
+]
+},
+{
+"t": 21.462,
+"e": 25.839,
+"text": "Inside: a post office, a grocery store, a laundromat, even a church.",
+"cap": [
+[
+21.452,
+"Inside:"
+],
+[
+22.212,
+"a post office,"
+],
+[
+22.982,
+"a grocery store,"
+],
+[
+24.202,
+"a laundromat,"
+],
+[
+24.942,
+"even a church."
+]
+],
+"w": [
+[
+21.45,
+"inside"
+],
+[
+22.21,
+"a"
+],
+[
+22.29,
+"post"
+],
+[
+22.66,
+"office"
+],
+[
+22.98,
+"a"
+],
+[
+23.03,
+"grocery(2)"
+],
+[
+23.52,
+"store"
+],
+[
+24.2,
+"a"
+],
+[
+24.25,
+"laundromat"
+],
+[
+24.94,
+"even"
+],
+[
+25.2,
+"a"
+],
+[
+25.27,
+"church"
+]
+]
+},
+{
+"t": 26.139,
+"e": 29.146,
+"text": "And school? Kids can walk there through an underground tunnel.",
+"cap": [
+[
+26.129,
+"And school?"
+],
+[
+26.939,
+"Kids can walk"
+],
+[
+27.669,
+"there through an"
+],
+[
+28.129,
+"underground tunnel."
+]
+],
+"w": [
+[
+26.13,
+"and"
+],
+[
+26.22,
+"school"
+],
+[
+26.94,
+"kids"
+],
+[
+27.21,
+"can(2)"
+],
+[
+27.36,
+"walk"
+],
+[
+27.67,
+"there"
+],
+[
+27.82,
+"through"
+],
+[
+28.06,
+"an(2)"
+],
+[
+28.13,
+"underground"
+],
+[
+28.81,
+"tunnel"
+]
+]
+},
+{
+"t": 29.396,
+"e": 33.083,
+"text": "Handy, since more than 20 feet of snow falls here in an average year.",
+"cap": [
+[
+29.396,
+"Handy,"
+],
+[
+29.896,
+"since more than"
+],
+[
+30.436,
+"20 feet of"
+],
+[
+31.036,
+"snow falls here"
+],
+[
+32.166,
+"in an average"
+],
+[
+32.786,
+"year."
+]
+],
+"w": [
+[
+29.4,
+"handy"
+],
+[
+29.9,
+"since"
+],
+[
+30.1,
+"more"
+],
+[
+30.3,
+"than(2)"
+],
+[
+30.44,
+"twenty(2)"
+],
+[
+30.72,
+"feet"
+],
+[
+30.96,
+"of"
+],
+[
+31.04,
+"snow"
+],
+[
+31.48,
+"falls"
+],
+[
+31.93,
+"here"
+],
+[
+32.17,
+"in"
+],
+[
+32.24,
+"an(2)"
+],
+[
+32.34,
+"average(3)"
+],
+[
+32.79,
+"year"
+]
+]
+},
+{
+"t": 33.363,
+"e": 37.714,
+"text": "So you could mail a letter, buy groceries, and get to class, without putting on a coat.",
+"cap": [
+[
+33.373,
+"So you could"
+],
+[
+33.743,
+"mail a letter,"
+],
+[
+34.403,
+"buy groceries,"
+],
+[
+35.503,
+"and get to"
+],
+[
+35.883,
+"class,"
+],
+[
+36.643,
+"without putting on"
+],
+[
+37.323,
+"a coat."
+]
+],
+"w": [
+[
+33.37,
+"so"
+],
+[
+33.45,
+"you"
+],
+[
+33.59,
+"could"
+],
+[
+33.74,
+"mail"
+],
+[
+34.05,
+"a"
+],
+[
+34.09,
+"letter"
+],
+[
+34.4,
+"buy"
+],
+[
+34.77,
+"groceries(2)"
+],
+[
+35.5,
+"and(2)"
+],
+[
+35.63,
+"get(2)"
+],
+[
+35.79,
+"to(3)"
+],
+[
+35.88,
+"class"
+],
+[
+36.64,
+"without(2)"
+],
+[
+36.91,
+"putting(2)"
+],
+[
+37.21,
+"on(2)"
+],
+[
+37.32,
+"a"
+],
+[
+37.36,
+"coat"
+]
+]
+},
+{
+"t": 37.994,
+"e": 39.242,
+"text": "Just don't miss the tunnel.",
+"cap": [
+[
+37.994,
+"Just don't miss"
+],
+[
+38.684,
+"the tunnel."
+]
+],
+"w": [
+[
+37.99,
+"just"
+],
+[
+38.26,
+"don't(2)"
+],
+[
+38.46,
+"miss"
+],
+[
+38.68,
+"the"
+],
+[
+38.78,
+"tunnel"
+]
+]
+}
+]
