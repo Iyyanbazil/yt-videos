@@ -17,3 +17,4 @@ None yet. First one is due 4 January 2027.
 
 # Data status
 - 29 December 2026: the first new Short had been live about 16 hours. Metricool showed 13 subscribers and no rows for single videos, so there is nothing to conclude yet.
+- 29 December 2026, vidIQ (linked by the user, reads YouTube Analytics): 1 to 29 December showed 46 views across 11 older videos, too few to conclude anything. The 28 December Short is not in the data yet, because YouTube's numbers run a few days late.

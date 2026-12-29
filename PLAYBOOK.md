@@ -17,11 +17,15 @@ Metricool brand id 9327577, timezone Asia/Karachi. Short slots: see "Upload time
 
 ## Learn from every upload
 Every run, before choosing a topic:
+0. If the vidIQ tools are present, make ONE vidiq_channel_analytics call (5 credits): channelId UCF3WxXIJBTMncQpuQkIgNEw, dimensions ["video"], startDate 2026-12-28, endDate today, maxResults 200, metrics views, engagedViews, estimatedMinutesWatched, averageViewDuration, averageViewPercentage, likes, comments, shares. On Sundays use that one call for views by country (dimensions ["country"]) instead, to see the US share. YouTube's numbers run a few days late, so a missing video means no data yet, not zero views. averageViewPercentage goes in percent_watched. See "vidIQ stays free" below. If vidIQ is missing, out of credits or failing, use Metricool only and say so.
 1. Pull Metricool "all videos" stats (YTVV02, 06, 07, 08, 09, 11, 12, 17), and separately country (YTDP01, 02), traffic source (YTTS01, 02) and channel totals (YTEV01, 02, 05). Different groups go in separate requests.
 2. Append one row per published video to STATS.csv while it is up to 8 days old, then once at about 28 days. Never fill a missing number with a guess: leave it blank.
 3. For each video that reaches 7 days, add a verdict line to LEARNINGS.md: topic, hook style, length, slot, weekday, views, percent watched (average view duration / length), likes, comments, shares, and one thing to repeat or change.
 4. Compare videos only at the same age. Judge first by percent watched, then shares and comments, then views.
 5. Say in LOG.md which learning shaped today's video. If there is not enough data yet, say so.
+
+## vidIQ stays free
+The user wants everything free (29 December 2026). The free plan has 150 credits a month. Use at most one 5-credit stats call per run, never an audit, search, score or generation tool, and never an upgrade, trial or purchase. vidiq_balance and vidiq_user_channels cost 0. Read stats only: never use vidIQ to change videos, reply to comments, connect accounts or post.
 
 ## Get better every day
 - Each Short must improve one named thing over the last one: hook, pacing, map detail, motion, sound effects, voice delivery or ending. Write it in LOG.md as "Improved today: ...".
@@ -50,7 +54,7 @@ Rotate Shorts through three US Eastern slots by publish date: A 12:00, B 16:00, 
 ## US audience
 - Hook, wording and examples for a viewer in the United States: American spelling, miles, feet, acres and Fahrenheit, month before day, comparisons to US places and things.
 - Aim for about half of the Shorts on a US place or with a direct US link. Use US holidays and seasons when they fit the topic truthfully.
-- Metricool gives followers by country, not views by country. The US share of views is only visible in YouTube Studio (Audience, Geography). Use it when the user provides it, and never estimate it.
+- Metricool gives followers by country, not views by country. The US share of views comes from the Sunday vidIQ country report or from YouTube Studio when the user provides it. Never estimate it.
 
 ## Hold rule
 The user is away until about 27 January 2027 and wants steady daily progress. If something fails, fix it, or switch to a simpler topic, so the day still gets a video. Retry a failed upload once. Leave a day empty only if no version passes the checks, and say why in LOG.md. Never publish a broken video or one that may break YouTube's rules just to fill a day.
