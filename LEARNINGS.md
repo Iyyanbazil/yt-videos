@@ -14,3 +14,6 @@ Nothing is known yet from this channel's own new videos. Starting points from ou
 
 # Verdicts at 7 days
 None yet. First one is due 4 January 2027.
+
+# Data status
+- 29 December 2026: the first new Short had been live about 16 hours. Metricool showed 13 subscribers and no rows for single videos, so there is nothing to conclude yet.

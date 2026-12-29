@@ -37,7 +37,7 @@ Every Short gets one visual style and one story format. Never repeat the style o
 - Formats: quiz; countdown; mystery story; myth check; "what if you walked or drove it"; one place through time; side-by-side comparison; a journey in one unbroken camera move; one strange object or border explained.
 - At least 1 Short in 4 uses generated 3D or character scenes for most of its length, not a map.
 - Also change the opening line, colour palette, music style, caption style, length and closing. Do not end every video with a question.
-- Used so far: 28 Dec flat map/list; 29 Dec 3D-look jungle scan/mystery story; 30 Dec flat map to globe/quiz; 31 Dec cut-paper/strange border explained.
+- Used so far: 28 Dec flat map/list; 29 Dec 3D-look jungle scan/mystery story; 30 Dec flat map to globe/quiz; 31 Dec cut-paper/strange border explained; 1 Jan 3D low-poly diorama/one unbroken camera journey.
 - Before publishing, compare the new frames with the last 5 videos. If a stranger would think it is the same video with new words, change it.
 - Generated scenes must look clearly animated. If any scene looks realistic, set the AI label. No paid video generators.
 

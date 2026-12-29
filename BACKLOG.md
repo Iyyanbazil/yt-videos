@@ -1,6 +1,5 @@
 # Topic ideas (verify every fact before use)
 - Why almost nobody lives in most of Australia
-- The town where one building holds nearly everyone (Whittier, Alaska)
 - Countries that changed their names, and why
 - The shortest border on Earth
 - Why Africa looks too small on your map

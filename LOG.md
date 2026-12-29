@@ -4,6 +4,7 @@
 | 2026-12-29 22:00 | Short | Lost Maya city Valeriana (laser scan) | The Lost Maya City Found on Page 16 of Google | 488616578 |
 | 2026-12-30 22:00 | Short | US state closest to Africa (globe quiz) | Which US State Is Closest to Africa? (Not Florida) | 488616598 |
 | 2026-12-31 22:00 | Short | Pheasant Island (France/Spain swap) | This Island Switches Countries Every 6 Months | 489548321 |
+| 2027-01-02 02:00 (1 Jan 16:00 US Eastern, slot B) | Short | Whittier, Alaska (one-building town) | The Alaska Town Where Almost Everyone Lives in One Building | 491684498 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
@@ -16,3 +17,10 @@ Run notes
 
 31 Dec sources: connexionfrance.com (swap dates, 24 meetings, war from 1635 to 1659, treaties of 1856 and 1901, closed to the public), euronews.com and hola.com (dates, 200 m long, no pheasants), amusingplanet.com (closed, distance to each bank, royal wedding), Wikipedia (1.69 acres, population 0). Football field 1.32 acres is 360 x 160 ft. Not used because only one source had it: Spain keeping the island for two years during Covid.
 - 28 Dec 2026: at the user's request, added a learning step for every upload, a three-slot upload time test and US audience rules to PLAYBOOK.md, plus STATS.csv. The next Short (1 January US Eastern) uses slot B: 02:00 Karachi on 2 January.
+
+1 Jan sources: dot.alaska.gov Whittier Tunnel pages (winter hours: last opening toward Whittier 10:30 to 10:45 PM, gates lock 11 PM, reopens in the morning; snowfall 241 or 257 in a year on the same page), Wikipedia (272 people in 2020, 268 in of snow, 13,300 ft tunnel, only land access; Begich Towers 14 floors, 1953 to 1957), NPR, CBS News and Smithsonian Magazine (most residents in one building, post office, grocery, laundromat, church, underground school tunnel). Narrated as "more than 20 feet", a yearly total. Police station and clinic left out because their current place was not confirmed.
+- 29 Dec 2026: 30 and 31 Dec were already scheduled, so made one Short for 1 January (slot B). The first Short was published (youtube.com/shorts/CIGuqkh8dFI). Metricool still has no video, traffic source or country rows, so its numbers are blank in STATS.csv and no learning from uploads shaped this topic yet; it was chosen for a US place and variety.
+  Style: 3D low-poly diorama (three.js) with characters. Format: a journey in one unbroken camera move. Captions in dark pills, US road-sign headings, music-box winter music, ending on a statement instead of a question.
+  Improved today: motion. One continuous 3D camera move with day, night and snow instead of separate scenes. Self-score: hook 4, clarity 5, variety 5, motion 5, ending 4.
+  Reusable: studio/three_render.js renders any three.js scene file (about 0.3 to 0.6 s a frame, run 3 parts at once), studio/sheet.sh makes contact sheets.
+  Rules check: original animation, no real people, clearly animated, so no AI label. The public channel page could not be opened, so channel notices were not checked.
