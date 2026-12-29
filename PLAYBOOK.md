@@ -62,6 +62,15 @@ The user is away until about 27 January 2027 and wants steady daily progress. If
 ## YouTube rules check (before every publish)
 Compare the finished video, title, description and tags with YouTube's Community Guidelines, inauthentic content and altered content rules. It must be original, not misleading, not near-identical to earlier videos, not shocking, free of other people's material, and correctly labelled. Once a week, search for changes to these rules. If the channel shows a strike, warning or removed video, stop publishing and tell the user.
 
+## Protect the channel and future monetization
+The user asked for this on 29 December 2026. YouTube's monetization page bars mass-produced or templated videos ("inauthentic content") and reposted material ("reused content"), and one breach can end monetization for the whole channel.
+- Every video needs its own research, angle, script and scene design, and something a viewer could not get by reading a list. If only the names or numbers differ from an earlier video, do not publish it.
+- Only our own drawings, code, narration, music and sounds, plus public-domain map data. Never copy another channel's script, title, thumbnail or shot order. Keep sources in the description.
+- One Short a day and three long videos a week is the most, never more to chase money. Drop a video rather than publish a weak one.
+- No bought views or subscribers, sub-for-sub, giveaways for follows, fake comments or clickbait the video does not deliver.
+- Never promise income or say when the channel will earn.
+- Long videos matter most: watch hours come from long videos, not from the Shorts feed. Put effort into their opening 30 seconds and watch time.
+
 ## Never
 - Finance, health, legal or political advice; territorial disputes; current wars; tragedies used for shock.
 - Other people's clips, images, music, logos or characters.
