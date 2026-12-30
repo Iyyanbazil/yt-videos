@@ -1,6 +1,6 @@
 # Animio daily playbook
 
-Channel: YouTube @Animio0000. Audience: US viewers, English. Format: animated map and geography facts.
+Channel: YouTube @Animio0000. Audience: English-speaking viewers in countries with high ad rates (see "High ad rate audience"). Format: animated map and geography facts.
 Metricool brand id 9327577, timezone Asia/Karachi. Short slots: see "Upload time test" below.
 
 ## Publishing plan
@@ -38,7 +38,7 @@ Main measure: stayed to watch when the user sends Studio screenshots, otherwise 
 
 ## Learn from every upload
 Every run, before choosing a topic:
-0. If the vidIQ tools are present, make ONE vidiq_channel_analytics call (5 credits): channelId UCF3WxXIJBTMncQpuQkIgNEw, dimensions ["video"], startDate 2026-12-28, endDate today, maxResults 200, metrics views, engagedViews, estimatedMinutesWatched, averageViewDuration, averageViewPercentage, likes, comments, shares. On Sundays use that one call for views by country (dimensions ["country"]) instead, to see the US share. YouTube's numbers run a few days late, so a missing video means no data yet, not zero views. averageViewPercentage goes in percent_watched. See "vidIQ stays free" below. If vidIQ is missing, out of credits or failing, use Metricool only and say so.
+0. If the vidIQ tools are present, make ONE vidiq_channel_analytics call (5 credits): channelId UCF3WxXIJBTMncQpuQkIgNEw, dimensions ["video"], startDate 2026-12-28, endDate today, maxResults 200, metrics views, engagedViews, estimatedMinutesWatched, averageViewDuration, averageViewPercentage, likes, comments, shares. On Sundays use that one call for views by country (dimensions ["country"]) instead, to see the share from high ad rate countries. YouTube's numbers run a few days late, so a missing video means no data yet, not zero views. averageViewPercentage goes in percent_watched. See "vidIQ stays free" below. If vidIQ is missing, out of credits or failing, use Metricool only and say so.
 1. Pull Metricool "all videos" stats (YTVV02, 06, 07, 08, 09, 11, 12, 17), and separately country (YTDP01, 02), traffic source (YTTS01, 02) and channel totals (YTEV01, 02, 05). Different groups go in separate requests.
 2. Append one row per published video to STATS.csv while it is up to 8 days old, then once at about 28 days. Never fill a missing number with a guess: leave it blank.
 3. For each video that reaches 7 days, add a verdict line to LEARNINGS.md: topic, hook style, length, slot, weekday, views, percent watched (average view duration / length), likes, comments, shares, and one thing to repeat or change.
@@ -72,10 +72,14 @@ Rotate Shorts through three US Eastern slots by publish date: A 12:00, B 16:00, 
 - If one slot's median is at least 25% higher, use it for 2 of every 3 Shorts and keep testing the others with the rest. If not, call it no clear difference and keep rotating.
 - YouTube says publish time is not known to affect long-term performance, so topic, hook and percent watched matter more. Never delay a good video for the clock.
 
-## US audience
-- Hook, wording and examples for a viewer in the United States: American spelling, miles, feet, acres and Fahrenheit, month before day, comparisons to US places and things.
-- Aim for about half of the Shorts on a US place or with a direct US link. Use US holidays and seasons when they fit the topic truthfully.
-- Metricool gives followers by country, not views by country. The US share of views comes from the Sunday vidIQ country report or from YouTube Studio when the user provides it. Never estimate it.
+## High ad rate audience
+On 30 December 2026 the user replaced the US-only target: viewers do not have to be in the US, but should come from countries where ads pay well.
+- Core group (English-speaking): United States, Canada, United Kingdom, Ireland, Australia, New Zealand. Also welcome: Switzerland, Norway, Denmark, Sweden, Netherlands, Germany, Austria, Belgium, Finland, Singapore. Estimates by dynamoi.com (December 2026) rank the US, Switzerland, Norway and Australia highest. Published ad rates are estimates and differ by source, so use them for the order only.
+- Topics: rotate places these viewers know or care about. Over any 10 Shorts aim for about 4 on the US, 3 on the UK, Ireland, Canada, Australia or New Zealand, and 3 on Europe or a question that works everywhere. Broad "your country" ideas suit all of them.
+- Wording that works in all of them: clear plain English, American spelling. Say miles or feet and show kilometers or meters on screen too. Comparisons should be understood outside the US (a soccer field, the Eiffel Tower), or give two. Avoid "here in America" and US-only jokes.
+- Never pretend a video is about a country to win its viewers, and never pick finance, health or other barred topics for their ad rates. The niche stays geography.
+- Measure: share of views from the core group and the wider list, from the Sunday vidIQ country report or YouTube Studio screenshots. Never estimate it. Baseline, Superpowers on 30 December: Ireland 17%, Canada 14%, UK 13%, so at least 44% from the core group. Track it in LEARNINGS.md every Sunday.
+- Longer videos matter most for ad income. Aim for 8 to 10 minutes when the topic holds it, because videos over 8 minutes can carry ads in the middle once the channel is monetized. Never pad a video to reach 8 minutes.
 
 ## Hold rule
 The user is away until about 27 January 2027 and wants steady daily progress. If something fails, fix it, or switch to a simpler topic, so the day still gets a video. Retry a failed upload once. Leave a day empty only if no version passes the checks, and say why in LOG.md. Never publish a broken video or one that may break YouTube's rules just to fill a day.
@@ -105,7 +109,7 @@ The user confirmed on 29 December 2026: stay in one niche, geography told with a
 
 ## Long videos
 Use the "Planned long videos" list in BACKLOG.md first, in order.
-From 4 January 2027: Monday, Wednesday and Friday (US Eastern dates). Publish at 17:00 US Eastern (03:00 Karachi the next day) when that date's Short is in slot A, and at 12:00 US Eastern (22:00 Karachi) when it is in slot B or C, so the two are hours apart. 1920x1080, 6 to 10 minutes, own thumbnail, file under 95 MB. One clear question answered in depth, with varied scenes. Skip the day if it cannot be done well.
+From 4 January 2027: Monday, Wednesday and Friday (US Eastern dates). Publish at 17:00 US Eastern (03:00 Karachi the next day) when that date's Short is in slot A, and at 12:00 US Eastern (22:00 Karachi) when it is in slot B or C, so the two are hours apart. 1920x1080, 6 to 10 minutes (8 or more when the topic holds it), own thumbnail, file under 95 MB. One clear question answered in depth, with varied scenes. Skip the day if it cannot be done well.
 
 ## YouTube post settings
 type short or video, privacy public, category EDUCATION, madeForKids false, isAiGeneratedContent false for clearly animated maps.

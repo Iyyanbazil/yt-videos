@@ -1,5 +1,5 @@
 # Topic ideas (verify every fact before use)
-- FIRST, 3 January: Every US state is number 1 at something (see One-month learning plan)
+- FIRST, 3 January (then a follow-up with other countries, such as UK counties, Canadian provinces or Australian states, only if it does well): Every US state is number 1 at something (see One-month learning plan)
 - Why almost nobody lives in most of Australia
 - Countries that changed their names, and why
 - The shortest border on Earth
