@@ -34,3 +34,4 @@ Run notes
   Rules check: original animation, no real people, clearly animated, so no AI label. Metricool shows the 28 and 29 December Shorts as published. YouTube Studio notices cannot be seen from here.
 - 30 Dec 2026, later: the user sent YouTube Studio screenshots. Numbers are in STATS.csv and LEARNINGS.md.
 - 30 Dec 2026, decided after the user said to choose freely, learn from results and proceed: free plan, about 16 YouTube videos a month and up to 4 also on the Facebook page Animio once the user connects it in Metricool. From 4 January: Shorts on Tuesday, Thursday and Saturday, a long video every second Monday. Reason: Metricool's free limit of 20 posts a month, counted per network. See Publishing plan in PLAYBOOK.md.
+- 30 Dec 2026, later: the user rejected the smaller plan. Back to one Short every day and three long videos a week. The 20-post limit still needs a second posting route; see Publishing plan.
