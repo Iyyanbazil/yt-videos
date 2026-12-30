@@ -5,6 +5,7 @@
 | 2026-12-30 22:00 | Short | US state closest to Africa (globe quiz) | Which US State Is Closest to Africa? (Not Florida) | 488616598 |
 | 2026-12-31 22:00 | Short | Pheasant Island (France/Spain swap) | This Island Switches Countries Every 6 Months | 489548321 |
 | 2027-01-02 02:00 (1 Jan 16:00 US Eastern, slot B) | Short | Whittier, Alaska (one-building town) | The Alaska Town Where Almost Everyone Lives in One Building | 491684498 |
+| 2027-01-03 05:00 (2 Jan 19:00 US Eastern, slot C) | Short | Ship staircase to Lake Superior (Seaway locks) | How Ocean Ships Climb 600 Feet to Reach Minnesota | 493709092 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
@@ -24,3 +25,10 @@ Run notes
   Improved today: motion. One continuous 3D camera move with day, night and snow instead of separate scenes. Self-score: hook 4, clarity 5, variety 5, motion 5, ending 4.
   Reusable: studio/three_render.js renders any three.js scene file (about 0.3 to 0.6 s a frame, run 3 parts at once), studio/sheet.sh makes contact sheets.
   Rules check: original animation, no real people, clearly animated, so no AI label. The public channel page could not be opened, so channel notices were not checked.
+
+2 Jan sources: seaway.dot.gov fact sheet (2,342 miles Atlantic to Duluth, locks fill and empty by gravity, 15 Seaway locks), greatlakes-seaway.com (7 + 8 + 1 locks; notice of 19 Feb 2026: target closing 5 Jan 2027 Montreal/Lake Ontario and 10 Jan Welland, opening 22 March 2026), michiganpublic.org 2 Dec 2026 (Soo Locks close 15 Jan, reopen 25 March), project.geo.msu.edu (Soo Locks, no pumps), worldatlas.com (lake levels 243, 569, 577, 601 ft; Welland 326 ft, falls 167 ft, no pumps; Soo 21 ft), NOAA (Washington Monument, about 555 ft).
+- 30 Dec 2026: 30 and 31 Dec and 1 Jan were already scheduled, so made one Short for 2 January (slot C). vidIQ and Metricool had no rows for the new Shorts, so no upload data shaped this topic. It was chosen for a US place, a visual question and the winter closing season.
+  Style: blueprint and cross-section. Format: one strange object explained. Statement ending, squeezebox waltz music, yellow label captions.
+  Improved today: map detail. A live elevation meter runs through nearly the whole video, so the viewer always knows how high the ship is. Self-score: hook 5, clarity 4, variety 4, motion 4, ending 4.
+  Reusable: studio/stairs.py has blueprint tools (hatch, dim, water, tag, gauge, scan-line cuts); studio/greatlakes.json has real Great Lakes shapes including the upper Niagara River.
+  Rules check: original animation, no real people, clearly animated, so no AI label. Metricool shows the 28 and 29 December Shorts as published. YouTube Studio notices cannot be seen from here.

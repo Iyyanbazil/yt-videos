@@ -18,6 +18,7 @@ None yet. First one is due 4 January 2027.
 # Data status
 - 29 December 2026: the first new Short had been live about 16 hours. Metricool showed 13 subscribers and no rows for single videos, so there is nothing to conclude yet.
 - 29 December 2026, vidIQ (linked by the user, reads YouTube Analytics): 1 to 29 December showed 46 views across 11 older videos, too few to conclude anything. The 28 December Short is not in the data yet, because YouTube's numbers run a few days late.
+- 30 December 2026: vidIQ returned no rows for videos from 28 December on, and Metricool had no single-video, country or traffic rows. Subscribers still 13. Two new Shorts are live, but there are still no numbers, so nothing to conclude.
 
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
