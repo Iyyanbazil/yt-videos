@@ -1,0 +1,701 @@
+[
+{
+"t": 0.12,
+"e": 4.021,
+"text": "This ocean ship is about to climb higher than the Washington Monument.",
+"cap": [
+[
+0.12,
+"This ocean ship"
+],
+[
+1.26,
+"is about to"
+],
+[
+1.69,
+"climb higher than"
+],
+[
+2.73,
+"the Washington Monument."
+]
+],
+"w": [
+[
+0.12,
+"this"
+],
+[
+0.27,
+"ocean"
+],
+[
+0.67,
+"ship"
+],
+[
+1.26,
+"is"
+],
+[
+1.38,
+"about"
+],
+[
+1.6,
+"to(3)"
+],
+[
+1.69,
+"climb"
+],
+[
+2.03,
+"higher"
+],
+[
+2.56,
+"than(2)"
+],
+[
+2.73,
+"the"
+],
+[
+2.79,
+"washington(2)"
+],
+[
+3.43,
+"monument"
+]
+]
+},
+{
+"t": 4.201,
+"e": 6.909,
+"text": "It's sailing from the Atlantic to Duluth, Minnesota.",
+"cap": [
+[
+4.201,
+"It's sailing from"
+],
+[
+4.841,
+"the Atlantic to"
+],
+[
+5.641,
+"Duluth,"
+],
+[
+6.281,
+"Minnesota."
+]
+],
+"w": [
+[
+4.2,
+"it's"
+],
+[
+4.32,
+"sailing"
+],
+[
+4.67,
+"from"
+],
+[
+4.84,
+"the(2)"
+],
+[
+5.0,
+"atlantic"
+],
+[
+5.52,
+"to(3)"
+],
+[
+5.64,
+"duluth"
+],
+[
+6.28,
+"minnesota"
+]
+]
+},
+{
+"t": 7.129,
+"e": 10.885,
+"text": "The problem? Lake Superior is 600 feet above the ocean.",
+"cap": [
+[
+7.109,
+"The problem?"
+],
+[
+8.089,
+"Lake Superior is"
+],
+[
+9.099,
+"600 feet above"
+],
+[
+10.319,
+"the ocean."
+]
+],
+"w": [
+[
+7.11,
+"the"
+],
+[
+7.17,
+"problem"
+],
+[
+8.09,
+"lake"
+],
+[
+8.27,
+"superior"
+],
+[
+9.01,
+"is"
+],
+[
+9.1,
+"six"
+],
+[
+9.37,
+"hundred(2)"
+],
+[
+9.72,
+"feet"
+],
+[
+10.05,
+"above"
+],
+[
+10.32,
+"the(2)"
+],
+[
+10.47,
+"ocean"
+]
+]
+},
+{
+"t": 11.135,
+"e": 13.713,
+"text": "So the ship takes the stairs. They're called locks.",
+"cap": [
+[
+11.145,
+"So the ship"
+],
+[
+11.565,
+"takes the stairs."
+],
+[
+12.655,
+"They're called locks."
+]
+],
+"w": [
+[
+11.14,
+"so"
+],
+[
+11.23,
+"the"
+],
+[
+11.3,
+"ship"
+],
+[
+11.56,
+"takes"
+],
+[
+11.82,
+"the"
+],
+[
+11.92,
+"stairs"
+],
+[
+12.66,
+"they're"
+],
+[
+12.82,
+"called"
+],
+[
+13.14,
+"locks"
+]
+]
+},
+{
+"t": 13.913,
+"e": 17.24,
+"text": "A gate closes, water pours in, and the whole ship floats up.",
+"cap": [
+[
+13.923,
+"A gate closes,"
+],
+[
+15.043,
+"water pours in,"
+],
+[
+15.943,
+"and the whole"
+],
+[
+16.393,
+"ship floats up."
+]
+],
+"w": [
+[
+13.92,
+"a"
+],
+[
+13.95,
+"gate"
+],
+[
+14.25,
+"closes"
+],
+[
+15.04,
+"water"
+],
+[
+15.29,
+"pours"
+],
+[
+15.72,
+"in"
+],
+[
+15.94,
+"and"
+],
+[
+16.06,
+"the"
+],
+[
+16.13,
+"whole"
+],
+[
+16.39,
+"ship"
+],
+[
+16.67,
+"floats"
+],
+[
+17.05,
+"up"
+]
+]
+},
+{
+"t": 17.49,
+"e": 20.045,
+"text": "7 of those, and it reaches Lake Ontario.",
+"cap": [
+[
+17.5,
+"7 of those,"
+],
+[
+18.5,
+"and it reaches"
+],
+[
+19.12,
+"Lake Ontario."
+]
+],
+"w": [
+[
+17.5,
+"seven"
+],
+[
+17.78,
+"of"
+],
+[
+17.91,
+"those"
+],
+[
+18.5,
+"and(2)"
+],
+[
+18.64,
+"it"
+],
+[
+18.7,
+"reaches"
+],
+[
+19.12,
+"lake"
+],
+[
+19.34,
+"ontario"
+]
+]
+},
+{
+"t": 20.245,
+"e": 22.362,
+"text": "Then it hits a wall. Niagara Falls.",
+"cap": [
+[
+20.235,
+"Then it hits"
+],
+[
+20.635,
+"a wall."
+],
+[
+21.345,
+"Niagara Falls."
+]
+],
+"w": [
+[
+20.23,
+"then"
+],
+[
+20.34,
+"it"
+],
+[
+20.43,
+"hits"
+],
+[
+20.63,
+"a"
+],
+[
+20.68,
+"wall"
+],
+[
+21.34,
+"niagara"
+],
+[
+21.8,
+"falls"
+]
+]
+},
+{
+"t": 22.712,
+"e": 26.5,
+"text": "So it goes around. 8 more locks, 326 feet up.",
+"cap": [
+[
+22.722,
+"So it goes"
+],
+[
+23.222,
+"around."
+],
+[
+24.122,
+"8 more locks,"
+],
+[
+25.032,
+"326 feet up."
+]
+],
+"w": [
+[
+22.72,
+"so"
+],
+[
+22.85,
+"it"
+],
+[
+22.91,
+"goes"
+],
+[
+23.22,
+"around"
+],
+[
+24.12,
+"eight"
+],
+[
+24.3,
+"more"
+],
+[
+24.55,
+"locks"
+],
+[
+25.03,
+"three"
+],
+[
+25.3,
+"hundred(4)"
+],
+[
+25.58,
+"twenty(2)"
+],
+[
+25.83,
+"six"
+],
+[
+26.1,
+"feet"
+],
+[
+26.33,
+"up"
+]
+]
+},
+{
+"t": 26.7,
+"e": 29.861,
+"text": "One last lock in Michigan, and it's on Lake Superior.",
+"cap": [
+[
+26.7,
+"One last lock"
+],
+[
+27.55,
+"in Michigan,"
+],
+[
+28.4,
+"and it's on"
+],
+[
+28.92,
+"Lake Superior."
+]
+],
+"w": [
+[
+26.7,
+"one"
+],
+[
+26.9,
+"last"
+],
+[
+27.23,
+"lock"
+],
+[
+27.55,
+"in"
+],
+[
+27.65,
+"michigan"
+],
+[
+28.4,
+"and(2)"
+],
+[
+28.56,
+"it's"
+],
+[
+28.7,
+"on(2)"
+],
+[
+28.92,
+"lake"
+],
+[
+29.14,
+"superior"
+]
+]
+},
+{
+"t": 30.161,
+"e": 33.802,
+"text": "16 steps, and not a single pump. Gravity fills every one.",
+"cap": [
+[
+30.171,
+"16 steps,"
+],
+[
+30.971,
+"and not a"
+],
+[
+31.331,
+"single pump."
+],
+[
+32.411,
+"Gravity fills"
+],
+[
+33.05,
+"every one."
+]
+],
+"w": [
+[
+30.17,
+"sixteen"
+],
+[
+30.6,
+"steps"
+],
+[
+30.97,
+"and"
+],
+[
+31.09,
+"not"
+],
+[
+31.29,
+"a"
+],
+[
+31.33,
+"single"
+],
+[
+31.71,
+"pump"
+],
+[
+32.41,
+"gravity"
+],
+[
+32.84,
+"fills"
+],
+[
+33.27,
+"every(2)"
+],
+[
+33.53,
+"one"
+]
+]
+},
+{
+"t": 34.102,
+"e": 37.277,
+"text": "But every January, the staircase closes until spring.",
+"cap": [
+[
+34.082,
+"But every January,"
+],
+[
+35.412,
+"the staircase closes"
+],
+[
+36.552,
+"until spring."
+]
+],
+"w": [
+[
+34.08,
+"but"
+],
+[
+34.18,
+"every(2)"
+],
+[
+34.45,
+"january"
+],
+[
+35.41,
+"the"
+],
+[
+35.48,
+"staircase"
+],
+[
+36.02,
+"closes"
+],
+[
+36.55,
+"until"
+],
+[
+36.82,
+"spring(2)"
+]
+]
+}
+]
