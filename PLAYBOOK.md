@@ -6,10 +6,13 @@ Metricool brand id 9327577, timezone Asia/Karachi. Short slots: see "Upload time
 ## Publishing plan
 The user confirmed on 30 December 2026: one Short every day and three long videos a week. Do not reduce this.
 - Shorts: every US Eastern date. Long videos: Monday, Wednesday and Friday from 4 January 2027.
-- Everything stays free. Metricool's free plan publishes 20 posts per calendar month, counted once per network (help.metricool.com), so it cannot carry the whole plan alone. Before scheduling, count what is published and scheduled in Metricool that calendar month (Karachi dates) and never pass 20.
-- Keep making the planned videos after the 20 are used. Commit them to videos/ with title, description, tags and planned time in LOG.md under "Waiting to be posted", and tell the user which ones are waiting. Only use another posting route the user has approved and recorded here.
-- Other approved posting routes: none yet.
-- Facebook: the user asked on 30 December 2026 for videos on their Facebook page Animio at the same time as YouTube. Only the page Animio (id 1489564154229923), never the pages Mixup or Rameen wear. In Metricool it uses up the 20, so YouTube comes first and Facebook is added only when posts are to spare or the user has approved another route.
+- Everything stays free, using two free plans (set up with the user on 30 December 2026):
+  - **Shorts: Buffer**, organization 6b34d65170195bec5dcd8062, YouTube channel Animio 6b34d6aaff36e1dda23e602e. Free limit: 10 scheduled at a time, 2 posts per channel in 24 hours, no monthly limit.
+  - **Long videos: Metricool**, brand 9327577. Free limit: 20 published posts per calendar month (Karachi dates), once per network. Never pass 20.
+- Before scheduling, check BOTH tools (Buffer list_posts and Metricool getScheduledPosts) and LOG.md, so nothing is posted twice. The Shorts up to 2 January US Eastern are already in Metricool: leave them there.
+- Buffer steps: upload_asset with the raw.githubusercontent.com link, check it is "ready", then create_post with mode customScheduled, dueAt in Karachi time (+05:00), schedulingType automatic, metadata.youtube type short, title, categoryId 27, privacy public, madeForKids false, isAiGenerated as the rules check says. Buffer has no tags field, so leave tags out. Afterwards confirm with get_post that the status is scheduled and there is no error. Never use addToQueue, shareNow or paid features.
+- Each run, look for Buffer posts with status error. If a Short failed, retry once, then use Metricool if the month still has room for the planned long videos. If Buffer is missing or asks for approval that nobody can give, do the same and tell the user.
+- Facebook: the user asked for videos on their Facebook page Animio at the same time as YouTube. Each run, check Buffer list_channels. When a Facebook page named Animio is there, schedule the same Short to it with the same dueAt (metadata.facebook type reel), including Shorts already scheduled for YouTube that have not gone out. Never post to the pages Mixup or Rameen wear. Until it is connected, publish to YouTube only and mention it at most once a week.
 
 ## One-month learning plan
 Main measure: stayed to watch when the user sends Studio screenshots, otherwise percent watched. Then likes, comments, shares, subscribers and views at the same age.
@@ -22,7 +25,7 @@ Main measure: stayed to watch when the user sends Studio screenshots, otherwise 
 - Weekly note in LEARNINGS.md every Sunday: what worked, what did not, what changes next week.
 
 ## Each run
-1. Read LOG.md and LEARNINGS.md. Get scheduled posts for the next 3 days. Never schedule two Shorts for one date and never repeat a topic.
+1. Read LOG.md and LEARNINGS.md. Get scheduled posts for the next 3 days from Buffer and Metricool. Never schedule two Shorts for one date and never repeat a topic.
 2. Choose the target date: the earliest US Eastern date with no Short, starting today if its slot is more than an hour away. Count dates in US Eastern time, one Short per date, and take the slot from the upload time test. Keep up to 3 days scheduled ahead as a buffer: make one Short per run, or two when fewer than 2 future days are covered. If 3 days are already covered, only update stats and the log.
 3. Do the "Learn from every upload" steps below and update STATS.csv and LEARNINGS.md. Do not draw conclusions from a few views. Lean towards what holds attention, and keep about 1 in 4 videos as a new idea.
 4. Pick a topic (BACKLOG.md, or a better one) and write an original script with a real angle: a surprise, a reason or a comparison, not a bare list. Vary structure, opening, length and visuals from the last 5 videos. Same brand look is fine; same template with swapped names is not.
@@ -30,8 +33,8 @@ Main measure: stayed to watch when the user sends Studio screenshots, otherwise 
 6. Narration first: Kokoro voice (see studio/vo.py), natural speed 1.0 to 1.15. Time the visuals and captions to the measured audio, not the other way round.
 7. Draw with code (studio/short.py is the working example): 1080x1920, 30 fps, 20 to 40 seconds, hook in the first 1.5 seconds, captions above y=1500, original music.
 8. Check still frames from every scene: no clipped, overlapping or misspelled text, right country highlighted, numbers match the script. Check length, audio loudness and that narration does not overlap.
-9. Commit to videos/, push, then schedule through Metricool with the raw.githubusercontent.com link.
-10. Record date, topic, title, sources and Metricool post id in LOG.md and push.
+9. Commit to videos/, push, then schedule with the raw.githubusercontent.com link: Shorts through Buffer, long videos through Metricool (see Publishing plan).
+10. Record date, topic, title, sources and the Buffer or Metricool post id in LOG.md and push.
 
 ## Learn from every upload
 Every run, before choosing a topic:
