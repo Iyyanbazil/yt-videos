@@ -20,6 +20,13 @@ None yet. First one is due 4 January 2027.
 - 29 December 2026, vidIQ (linked by the user, reads YouTube Analytics): 1 to 29 December showed 46 views across 11 older videos, too few to conclude anything. The 28 December Short is not in the data yet, because YouTube's numbers run a few days late.
 - 30 December 2026: vidIQ returned no rows for videos from 28 December on, and Metricool had no single-video, country or traffic rows. Subscribers still 13. Two new Shorts are live, but there are still no numbers, so nothing to conclude.
 
+# First real numbers (YouTube Studio screenshots from the user, 30 December 2026, about 14:40 Karachi)
+- Superpowers (28 Dec, 25 s, about 40 hours old): 1,403 views, 61.0% stayed to watch, 39.0% swiped away, 12 likes, 2 comments, 0 subscribers, 4.6 watch hours, 701 unique viewers so far. 95% Shorts feed. Most views came in the first few hours, then a second small push about a day later. Retention starts above 100%, is about 60% at 12 s and drops fast in the last 3 s. Top countries: Ireland 17%, Canada 14%, UK 13%. The US was not in the top three.
+- Lost Maya city (29 Dec, 40 s, about 16 hours old): 322 views, 36.6% stayed to watch, 63.4% swiped away, 8 likes, 0 comments, 0 subscribers, 0.9 watch hours. 95% Shorts feed.
+- Both are far above the channel's typical range that Studio shows. No notices on either video.
+- Early signal, only two videos, not a rule yet: Superpowers opened on a bright map with a clear promise and reached the first country by about 2 s. Maya held a mock search page for about 4 s before showing the city. Test next: put the real subject (place, map or moving object) on screen in the first second, never a page of text or a screen mock-up, with a simple promise in under 2 s.
+- vidIQ and Metricool lag. Stayed to watch is only in Studio, so use it whenever the user sends screenshots (stayed_to_watch column in STATS.csv). percent_watched stays blank because Studio did not show it.
+
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
 - "Why almost nobody lives in ...": Middle of USA 1.3M views in a month (channel with 25K subscribers, 536x), Western Australia 1.5M (same channel), Northern California 209K (809 subscribers, 815x), Alaska 129K (355 subscribers), Wyoming 50K (3.5K subscribers, 101x).

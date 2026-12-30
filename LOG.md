@@ -32,3 +32,5 @@ Run notes
   Improved today: map detail. A live elevation meter runs through nearly the whole video, so the viewer always knows how high the ship is. Self-score: hook 5, clarity 4, variety 4, motion 4, ending 4.
   Reusable: studio/stairs.py has blueprint tools (hatch, dim, water, tag, gauge, scan-line cuts); studio/greatlakes.json has real Great Lakes shapes including the upper Niagara River.
   Rules check: original animation, no real people, clearly animated, so no AI label. Metricool shows the 28 and 29 December Shorts as published. YouTube Studio notices cannot be seen from here.
+- 30 Dec 2026, later: the user sent YouTube Studio screenshots. Numbers are in STATS.csv and LEARNINGS.md.
+- Open question to the user: Metricool's free plan publishes 20 posts a month, counted per network (help.metricool.com). The current plan is about 43 in January, so posting would stop around mid-January. The user also asked for Facebook posts at the same time; the Facebook page is not connected in Metricool yet. Waiting for their choice; do not change the plan or post to Facebook until they answer.
