@@ -6,7 +6,7 @@
 | 2026-12-31 22:00 | Short | Pheasant Island (France/Spain swap) | This Island Switches Countries Every 6 Months | 489548321 |
 | 2027-01-02 02:00 (1 Jan 16:00 US Eastern, slot B) | Short | Whittier, Alaska (one-building town) | The Alaska Town Where Almost Everyone Lives in One Building | 491684498 |
 | 2027-01-03 05:00 (2 Jan 19:00 US Eastern, slot C) | Short | Ship staircase to Lake Superior (Seaway locks) | How Ocean Ships Climb 600 Feet to Reach Minnesota | 493709092 |
-| 2027-01-03 22:00 (3 Jan 12:00 US Eastern, slot A) | Short | Every US state is number 1 at something (6 states) | Every US State Is #1 at Something. Did You Know These 6? | YouTube: Metricool 495778748 (uuid 5478098501943574875). Facebook reel: Buffer 6b3616e80ddb17bb3e527020 |
+| 2027-01-03 22:00 (3 Jan 12:00 US Eastern, slot A) | Short | Every US state is number 1 at something (6 states) | Every US State Is #1 at Something. Did You Know These 6? | YouTube: Metricool 495783275 (uuid 5478098501943574875). Facebook reel: Buffer 6b3616e80ddb17bb3e527020 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
