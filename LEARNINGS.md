@@ -47,3 +47,4 @@ These are the winners only, so they show demand, not a guarantee. Breakout means
 - Fan funding: 500 subscribers, 3 uploads in 90 days, and 3,000 long-video watch hours in 12 months or 3 million Shorts views in 90 days.
 - Ad revenue now: 1,000 subscribers and 4,000 watch hours in 12 months or 10 million Shorts views in 90 days.
 - Ad revenue for new applicants from 1 February 2027, reported by air.io and cutpromedia.com (YouTube's own announcement could not be opened): 1,000 subscribers and 8,000 hours or 20 million Shorts views. Shorts feed time does not count as watch hours. Review usually takes about a month.
+- Studio Earn page, sent by the user on 31 December 2026 (its data is as of 26 December, before the new Shorts): 13 of 1,000 subscribers, 0 of 4,000 qualified watch hours, 2.3K of 10 million qualified Shorts views in 90 days.

@@ -5,7 +5,7 @@ k=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin');sr=24000
 L=[l.rstrip('\n') for l in open(sys.argv[1]) if l.strip()];o=[np.zeros(int(.12*sr))];T=[];pos=.12
 for l in L:
     say,cap,pause=(l.split('|')+['',''])[:3];cap=cap or say;pause=float(pause or .22)
-    a,_=k.create(say,voice='am_michael',speed=float(sys.argv[4]) if len(sys.argv)>4 else 1.1,lang='en-us');i=np.where(np.abs(a)>.01)[0];a=a[max(0,i[0]-100):i[-1]+900]
+    a,_=k.create(say,voice='am_michael',speed=float(sys.argv[4]) if len(sys.argv)>4 else 1.05,lang='en-us');i=np.where(np.abs(a)>.01)[0];a=a[max(0,i[0]-100):i[-1]+900]
     d=len(a)/sr;env=np.convolve(np.abs(a),np.ones(480)/480,'same')
     w=cap.split();g=[];cur=[]
     for x in w:
