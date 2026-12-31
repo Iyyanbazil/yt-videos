@@ -28,6 +28,13 @@ None yet. First one is due 4 January 2027.
 - vidIQ and Metricool lag. Stayed to watch is only in Studio, so use it whenever the user sends screenshots (stayed_to_watch column in STATS.csv). percent_watched stays blank because Studio did not show it.
 - 31 December 2026, vidIQ: first percent watched for Superpowers, 64.9% (16 s of 25 s on average), 1,164 views of which 721 engaged, 10 likes, 1 comment, 0 shares. YouTube's data runs late, so these are lower than the 1,403 views in Studio on 30 December and do not mean a drop. Maya and Closest to Africa have no rows yet. Metricool still has no single-video rows. Nothing new to conclude; the first verdict is due 4 January.
 
+# Closest to Africa, Studio screenshots from the user, 31 December 2026, 13:59 Karachi
+- About 16 hours old, 40 s: 1.3K views (Studio rounds it, STATS.csv has 1300), 62.2% stayed to watch, 37.7% swiped away, 15 likes, 0 subscribers, 6.5 watch hours. 96% Shorts feed, 1% search. Nearly all views came in the first 2.5 hours, then it went flat. Comments, retention and countries were not shown.
+- Fair comparison, same age (16 hours), same length (40 s), same slot (A): Maya had 322 views, 36.6% stayed and 0.9 watch hours. So length was not the problem with Maya. Topic and opening are the likely reasons.
+- Stayed to watch so far: Closest to Africa 62.2%, Superpowers 61.0%, Maya 36.6%. The two strong ones open on a moving map with one simple question or promise about places people know. This supports the opening rule, but it is only three videos.
+- The quiz format is strong once. Use it again with a new place and look before calling it a series.
+- Still 0 subscribers from all three. Next thing to test: one honest reason to subscribe in a Short that has a real follow-up.
+
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
 - "Why almost nobody lives in ...": Middle of USA 1.3M views in a month (channel with 25K subscribers, 536x), Western Australia 1.5M (same channel), Northern California 209K (809 subscribers, 815x), Alaska 129K (355 subscribers), Wyoming 50K (3.5K subscribers, 101x).
