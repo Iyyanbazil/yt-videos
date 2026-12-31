@@ -1,0 +1,8 @@
+Every state is number one at something.|Every state is #1 at something.|.1
+Georgia? Not peaches. Peanuts. More than half of America's crop.||.18
+Flattest state? Not Kansas. It's Florida.||.2
+The honey champion? Chilly North Dakota.||.2
+Kentucky hides the longest known cave on Earth.||.2
+Wyoming? Geysers. Yellowstone alone has over half of the world's.||.2
+And Colorado is so high, its lowest point beats the highest point of eighteen other states.|And Colorado is so high, its lowest point beats the highest point of 18 other states.|.3
+So, what's your home number one at?|So, what's your home #1 at?|.5

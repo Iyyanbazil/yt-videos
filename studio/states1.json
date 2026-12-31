@@ -1,0 +1,474 @@
+[
+{
+"t": 0.12,
+"e": 2.099,
+"text": "Every state is #1 at something.",
+"cap": [
+[
+0.13,
+"Every state is"
+],
+[
+0.94,
+"#1 at something."
+]
+],
+"w": [
+[
+0.13,
+"every(2)"
+],
+[
+0.35,
+"state"
+],
+[
+0.78,
+"is"
+],
+[
+0.94,
+"number"
+],
+[
+1.17,
+"one"
+],
+[
+1.46,
+"at"
+],
+[
+1.59,
+"something"
+]
+]
+},
+{
+"t": 2.199,
+"e": 6.003,
+"text": "Georgia? Not peaches. Peanuts. More than half of America's crop.",
+"cap": [
+[
+2.209,
+"Georgia?"
+],
+[
+2.739,
+"Not peaches."
+],
+[
+3.549,
+"Peanuts."
+],
+[
+4.439,
+"More than half"
+],
+[
+4.989,
+"of America's crop."
+]
+],
+"w": [
+[
+2.21,
+"georgia"
+],
+[
+2.74,
+"not"
+],
+[
+3.02,
+"peaches(2)"
+],
+[
+3.55,
+"peanuts"
+],
+[
+4.44,
+"more"
+],
+[
+4.6,
+"than(2)"
+],
+[
+4.72,
+"half"
+],
+[
+4.99,
+"of"
+],
+[
+5.08,
+"america's(2)"
+],
+[
+5.54,
+"crop"
+]
+]
+},
+{
+"t": 6.183,
+"e": 8.627,
+"text": "Flattest state? Not Kansas. It's Florida.",
+"cap": [
+[
+6.183,
+"Flattest state?"
+],
+[
+7.083,
+"Not Kansas."
+],
+[
+7.803,
+"It's Florida."
+]
+],
+"w": [
+[
+6.18,
+"flat"
+],
+[
+6.42,
+"test"
+],
+[
+6.58,
+"state"
+],
+[
+7.08,
+"not"
+],
+[
+7.3,
+"kansas"
+],
+[
+7.8,
+"it's"
+],
+[
+7.98,
+"florida"
+]
+]
+},
+{
+"t": 8.827,
+"e": 11.087,
+"text": "The honey champion? Chilly North Dakota.",
+"cap": [
+[
+8.807,
+"The honey champion?"
+],
+[
+9.937,
+"Chilly North Dakota."
+]
+],
+"w": [
+[
+8.81,
+"the"
+],
+[
+8.88,
+"honey"
+],
+[
+9.14,
+"champion"
+],
+[
+9.94,
+"chilly"
+],
+[
+10.25,
+"north"
+],
+[
+10.55,
+"dakota"
+]
+]
+},
+{
+"t": 11.287,
+"e": 13.879,
+"text": "Kentucky hides the longest known cave on Earth.",
+"cap": [
+[
+11.287,
+"Kentucky hides the"
+],
+[
+12.287,
+"longest known cave"
+],
+[
+13.357,
+"on Earth."
+]
+],
+"w": [
+[
+11.29,
+"kentucky"
+],
+[
+11.77,
+"hides"
+],
+[
+12.21,
+"the"
+],
+[
+12.29,
+"longest(2)"
+],
+[
+12.79,
+"known"
+],
+[
+13.05,
+"cave"
+],
+[
+13.36,
+"on(2)"
+],
+[
+13.5,
+"earth"
+]
+]
+},
+{
+"t": 14.079,
+"e": 18.289,
+"text": "Wyoming? Geysers. Yellowstone alone has over half of the world's.",
+"cap": [
+[
+14.079,
+"Wyoming?"
+],
+[
+14.879,
+"Geysers."
+],
+[
+15.799,
+"Yellowstone alone has"
+],
+[
+17.109,
+"over half of"
+],
+[
+17.679,
+"the world's."
+]
+],
+"w": [
+[
+14.08,
+"wyoming"
+],
+[
+14.88,
+"geysers"
+],
+[
+15.8,
+"yellowstone"
+],
+[
+16.49,
+"alone"
+],
+[
+16.9,
+"has"
+],
+[
+17.11,
+"over"
+],
+[
+17.29,
+"half"
+],
+[
+17.61,
+"of"
+],
+[
+17.68,
+"the"
+],
+[
+17.74,
+"world's"
+]
+]
+},
+{
+"t": 18.489,
+"e": 23.96,
+"text": "And Colorado is so high, its lowest point beats the highest point of 18 other states.",
+"cap": [
+[
+18.479,
+"And Colorado is"
+],
+[
+19.349,
+"so high,"
+],
+[
+20.459,
+"its lowest point"
+],
+[
+21.369,
+"beats the highest"
+],
+[
+22.289,
+"point of 18"
+],
+[
+23.219,
+"other states."
+]
+],
+"w": [
+[
+18.48,
+"and"
+],
+[
+18.57,
+"colorado"
+],
+[
+19.28,
+"is"
+],
+[
+19.35,
+"so"
+],
+[
+19.62,
+"high"
+],
+[
+20.46,
+"its"
+],
+[
+20.64,
+"lowest"
+],
+[
+21.06,
+"point"
+],
+[
+21.37,
+"beats"
+],
+[
+21.67,
+"the"
+],
+[
+21.76,
+"highest"
+],
+[
+22.29,
+"point"
+],
+[
+22.66,
+"of"
+],
+[
+22.82,
+"eighteen"
+],
+[
+23.22,
+"other"
+],
+[
+23.41,
+"states"
+]
+]
+},
+{
+"t": 24.26,
+"e": 25.839,
+"text": "So, what's your home #1 at?",
+"cap": [
+[
+24.27,
+"So,"
+],
+[
+24.48,
+"what's your home"
+],
+[
+25.08,
+"#1 at?"
+]
+],
+"w": [
+[
+24.27,
+"so"
+],
+[
+24.48,
+"what's"
+],
+[
+24.71,
+"your(2)"
+],
+[
+24.82,
+"home"
+],
+[
+25.08,
+"number"
+],
+[
+25.29,
+"one"
+],
+[
+25.61,
+"at"
+]
+]
+}
+]
