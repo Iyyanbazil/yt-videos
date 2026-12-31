@@ -48,3 +48,8 @@ These are the winners only, so they show demand, not a guarantee. Breakout means
 - Ad revenue now: 1,000 subscribers and 4,000 watch hours in 12 months or 10 million Shorts views in 90 days.
 - Ad revenue for new applicants from 1 February 2027, reported by air.io and cutpromedia.com (YouTube's own announcement could not be opened): 1,000 subscribers and 8,000 hours or 20 million Shorts views. Shorts feed time does not count as watch hours. Review usually takes about a month.
 - Studio Earn page, sent by the user on 31 December 2026 (its data is as of 26 December, before the new Shorts): 13 of 1,000 subscribers, 0 of 4,000 qualified watch hours, 2.3K of 10 million qualified Shorts views in 90 days.
+
+# Facebook page Animio (keep separate from YouTube, numbers from Buffer)
+- 31 December 2026, 14:06 Karachi: Closest to Africa reel, about 16 hours old: shown 286 times, 249 people reached, 1 reaction, 0 comments, 0 shares, 1 click. YouTube had about 1.3K views at the same age. One reel only, so no conclusion.
+- Older reels on the page (October and November, 14 of them): two makeovers reached 1,558 and 1,083 people, five reached about 210 to 280, seven reached 10 or fewer. The new reel is already among the better ones.
+- Buffer refreshes these about once a day. Read them each run with list_posts and includeMetrics.
