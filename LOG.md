@@ -6,6 +6,7 @@
 | 2026-12-31 22:00 | Short | Pheasant Island (France/Spain swap) | This Island Switches Countries Every 6 Months | 489548321 |
 | 2027-01-02 02:00 (1 Jan 16:00 US Eastern, slot B) | Short | Whittier, Alaska (one-building town) | The Alaska Town Where Almost Everyone Lives in One Building | 491684498 |
 | 2027-01-03 05:00 (2 Jan 19:00 US Eastern, slot C) | Short | Ship staircase to Lake Superior (Seaway locks) | How Ocean Ships Climb 600 Feet to Reach Minnesota | 493709092 |
+| 2027-01-03 22:00 (3 Jan 12:00 US Eastern, slot A) | Short | Every US state is number 1 at something (6 states) | Every US State Is #1 at Something. Did You Know These 6? | YouTube: Metricool 495760005. Facebook reel: Buffer 6b3616e80ddb17bb3e527020 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
@@ -39,3 +40,12 @@ Run notes
 - 30 Dec 2026, later: the user connected the Facebook page Animio in Buffer. Added the four Shorts already scheduled for YouTube (30 and 31 Dec, 1 and 2 Jan US Eastern) as Facebook reels at the same times. First post id 6b34d7a3f825697b22b453b7. Check on the next run that the first reel was published.
 - 30 Dec 2026, later: the user changed the target from US viewers to viewers in any country with high ad rates. PLAYBOOK.md section "High ad rate audience" replaces "US audience". The upload time test stays, because its slots also fall in the UK and Ireland evening.
 - 30 Dec 2026, later: the user wants viewers mainly from the UK, US and Australia. Topic mix, slots and backlog updated.
+
+3 Jan sources: rfdtv.com (Georgia 3.667 of 7.10 billion lb of peanuts in 2025, own division 51.6%), georgiaencyclopedia.org (California and South Carolina grow more peaches), news.ku.edu (Florida flattest, Kansas 7th, 48 states, 2014), USDA NASS honey report March 2026 (North Dakota 30.8, California 11.0, Montana 10.5 million lb in 2025), nps.gov (Mammoth Cave 426 miles; over half of the world's active geysers in Yellowstone), denvergazette.com and the list of US state high points (Colorado low point 3,317 ft; own count of states with a lower high point is 18, Maryland at 3,360 ft just misses). London to Edinburgh about 332 miles in a straight line, own calculation.
+- 31 Dec 2026: 31 Dec, 1 and 2 Jan were already scheduled, so made one Short for 3 January (slot A), the test topic set in the One-month learning plan.
+  Learning used: Superpowers held viewers best, so this keeps its broad, fast, personal idea with a new look, puts the moving map on screen in the first frame and reaches the first state at 2.2 s.
+  Style: pixel game. Format: rapid list with wrong guess, then right answer. Chiptune music, pixel captions, ends on a "select home" screen with the UK, Australia, Canada and Ireland.
+  Improved today: pacing. Six facts in 22 seconds, each with its own scene and sounds. Self-score: hook 4, clarity 4, variety 5, motion 5, ending 4.
+  Reusable: studio/states1.py has pixel tools (tx, sp sprites, block wipe, state shapes, roster grid); studio/states1_audio.py has game sounds.
+  Rules check: original animation, no real people or game characters, clearly animated, so no AI label. YouTube Studio notices cannot be seen from here.
+  PROBLEM: Buffer refused the YouTube post. Buffer's help page says automatic YouTube Shorts are unavailable on the free plan for now, with no end date. Used Metricool as the fallback. See Publishing plan. Facebook through Buffer still works, and the 30 December reel was published.

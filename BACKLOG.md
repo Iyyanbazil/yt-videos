@@ -1,5 +1,5 @@
 # Topic ideas (verify every fact before use)
-- FIRST, 3 January (then a follow-up with other countries, such as UK counties, Canadian provinces or Australian states, only if it does well): Every US state is number 1 at something (see One-month learning plan)
+- Follow-up to the 3 January "number 1" Short with UK counties, Canadian provinces or Australian states, only if that Short does well
 - Why almost nobody lives in most of Australia (early January, good for the main three)
 - How big Australia really is laid over the US and Europe
 - UK, Great Britain and England: what is the difference, on one map

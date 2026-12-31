@@ -26,6 +26,7 @@ None yet. First one is due 4 January 2027.
 - Both are far above the channel's typical range that Studio shows. No notices on either video.
 - Early signal, only two videos, not a rule yet: Superpowers opened on a bright map with a clear promise and reached the first country by about 2 s. Maya held a mock search page for about 4 s before showing the city. Test next: put the real subject (place, map or moving object) on screen in the first second, never a page of text or a screen mock-up, with a simple promise in under 2 s.
 - vidIQ and Metricool lag. Stayed to watch is only in Studio, so use it whenever the user sends screenshots (stayed_to_watch column in STATS.csv). percent_watched stays blank because Studio did not show it.
+- 31 December 2026, vidIQ: first percent watched for Superpowers, 64.9% (16 s of 25 s on average), 1,164 views of which 721 engaged, 10 likes, 1 comment, 0 shares. YouTube's data runs late, so these are lower than the 1,403 views in Studio on 30 December and do not mean a drop. Maya and Closest to Africa have no rows yet. Metricool still has no single-video rows. Nothing new to conclude; the first verdict is due 4 January.
 
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
