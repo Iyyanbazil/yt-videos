@@ -50,3 +50,4 @@ Run notes
   Rules check: original animation, no real people or game characters, clearly animated, so no AI label. YouTube Studio notices cannot be seen from here.
   PROBLEM: Buffer refused the YouTube post. Buffer's help page says automatic YouTube Shorts are unavailable on the free plan for now, with no end date. Used Metricool as the fallback. See Publishing plan. Facebook through Buffer still works, and the 30 December reel was published.
 - 31 Dec 2026, later: the user sent Studio screenshots for Closest to Africa. Numbers are in STATS.csv and LEARNINGS.md.
+- 31 Dec 2026, later: the user asked for more creativity, no two Shorts alike, and a like and subscribe animation. Added both rules to PLAYBOOK.md. Remade the 3 January Short with pixel buttons and a clicking hand (27.4 s): day-07b for YouTube, day-07b-facebook with FOLLOW for the Facebook reel. The 31 Dec, 1 Jan and 2 Jan Shorts were left as they are.

@@ -68,6 +68,19 @@ Every Short gets one visual style and one story format. Never repeat the style o
 - Before publishing, compare the new frames with the last 5 videos. If a stranger would think it is the same video with new words, change it.
 - Generated scenes must look clearly animated. If any scene looks realistic, set the AI label. No paid video generators.
 
+### No sameness (the user repeated this on 31 December 2026: no Short may look the same or like reused content, they want creativity and results)
+- Before writing code, write one line in LOG.md: "Creative idea: ...". It is the one thing a viewer has not seen on this channel, such as a new world, character, camera trick, joke or twist. No creative idea, no video.
+- Repeat what works (moving subject at once, one simple question, places people know), never how it looks. A returning format, such as the quiz, needs a new world, palette, music, caption style, opening line and ending.
+- Do not copy a scene file and swap the facts. Helper functions may be reused, scenes may not.
+- Put a contact sheet of the new video beside the last 5. Change it if two share the layout, palette or caption look.
+
+### Like and subscribe animation (asked for by the user on 31 December 2026)
+- Every new Short gets one short like and subscribe animation, about 2 to 3 seconds, drawn by us in that Short's own style. studio/states1.py buttons() is the pixel example. Never the same animation twice in a row: change the design, the trigger (cursor, character, vehicle, animal) and sometimes the moment.
+- Place it at the end or just after the main payoff, never in the first half, never over a fact, map label or caption, and keep it above the bottom 20% of the screen where apps put their own buttons.
+- Facebook has no subscribe button on reels, so make a second file that says FOLLOW (CTA=FOLLOW in states1.py) and use that one for the Facebook reel.
+- Do not use the YouTube logo, do not promise rewards for likes or subscribing, and do not add a spoken request unless there is a real reason, such as a coming episode.
+- Compare subscribers and the end of the retention curve before and after 3 January. If viewers leave when it appears, make it shorter or move it.
+
 ## Upload time test
 Rotate Shorts through three US Eastern slots by publish date: A 12:00, B 16:00, C 19:00. In Karachi (winter time) that is A 22:00 the same day, B 02:00 the next day, C 05:00 the next day. 28 to 31 December 2026 are all A. From 1 January 2027 the order is B, C, A, repeating. From 14 March 2027 US clocks move forward, so each slot is one hour earlier in Karachi.
 - Draw no conclusion until each slot has at least 4 videos that are 7 days old. Then compare median 7-day views, and check that weekday or one viral topic is not the real cause.

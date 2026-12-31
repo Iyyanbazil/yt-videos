@@ -47,5 +47,5 @@ coin(wd(5,'over')+.3);power(wd(6,'high'));add(fx,wd(6,'lowest')-.35,sq(900,.6,.2
 for i in range(18):blip(wd(6,'lowest')+.55+i*.055,330*2**(i/12),.13)
 power(wd(6,'eighteen'),.3);boom(wd(6,'eighteen'),.3)
 for i in range(6):blip(L[7]+i*.3,880 if i<5 else 1320,.2)
-coin(E[7]+.1,.35)
+blip(L[7]+1.10,520,.3);coin(L[7]+1.14,.26);blip(L[7]+1.90,520,.3);power(L[7]+1.94,.28)
 m=m/np.abs(m).max()*.5;o=m+.6*np.clip(fx,-1,1);o*=np.minimum(1,(D-np.arange(n)/sr)/.4);sf.write(sys.argv[1],o/np.abs(o).max()*.72,sr)

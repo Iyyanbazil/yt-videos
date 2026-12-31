@@ -1,9 +1,9 @@
 """Every US state is #1 at something. Short: 16-bit style pixel game, drawn at 270x480 and scaled up 4x. States and heights come from real data."""
-import cairocffi as C
+import os,cairocffi as C
 import kit
 from kit import *
 w,h=270,480
-T=json.load(open('states1.json'));DUR=round(T[-1]['e']+.95,2);L=[r['t'] for r in T];E=[r['e'] for r in T]
+T=json.load(open('states1.json'));DUR=round(T[-1]['e']+1.6,2);L=[r['t'] for r in T];E=[r['e'] for r in T]
 wd=lambda i,s,k=0:[q for q,x in T[i]['w'] if x.startswith(s)][k]
 PS='Press Start 2P';PX='Pixelify Sans'
 def hx(s):return tuple(int(s[i:i+2],16)/255 for i in(0,2,4))
@@ -279,6 +279,22 @@ def s6(c,t):
     e=wd(6,'eighteen')
     if t>e:R(c,40,400,190,30,K);R(c,42,402,186,26,RD);tx(c,'18 STATES BEATEN',135,411,8,WH,sh=None)
     elif t>be:tx(c,'HIGHEST POINT, EACH STATE',135,411,8,WH,sh=None)
+# ---------- like and subscribe, pixel style. CTA=FOLLOW makes the Facebook version
+CTA=os.environ.get('CTA','SUBSCRIBE')
+THUMB=["     kk    ","    kwwk   ","    kwwk   ","   kwwwk   ","kkkwwwwkkkk","kwkwwwwwwwk","kwkwwwwwwk ","kwkwwwwwwwk","kwkwwwwwwk ","kkkkkkkkk  "]
+HAND=["  kk      ","  kwk     ","  kwk     ","  kwkkk   ","  kwkwkkk ","kkkwwwwwkk","kwkwwwwwwk","kwwwwwwwwk"," kwwwwwwwk","  kwwwwwk ","  kkkkkkk "]
+def buttons(c,t,t0):
+    lk,sb=t0+.75,t0+1.55;y=337+round((1-back(seg(t,t0,t0+.25)))*150)
+    for x,q,wd_,col,lab in((16,lk,86,hx('3f7bff'),'LIKE'),(110,sb,144,RD,CTA)):
+        on=t>=q;d=2 if q<=t<q+.12 else 0;done=on and lab!='LIKE'
+        R(c,x,y+3,wd_,27,K);R(c,x,y+d,wd_,27,K);R(c,x+2,y+2+d,wd_-4,21,(DG if done else GR) if on else col);R(c,x+2,y+2+d,wd_-4,2,WH,.45)
+        if lab=='LIKE':sp(c,THUMB,x+7,y+7+d-(round(6*math.sin(seg(t,q,q+.3)*math.pi)) if on else 0),1.5);tx(c,'LIKED' if on else lab,x+(56 if on else 52),y+9+d,8,WH)
+        else:tx(c,({'SUBSCRIBE':'SUBSCRIBED!','FOLLOW':'FOLLOWING!'}[CTA] if on else CTA),x+wd_/2,y+9+d,8,WH)
+        star(c,x+wd_/2,y+8,t,18,q)
+    P=[(t0,(250,420)),(lk-.05,(62,350)),(lk+.25,(62,350)),(sb-.05,(186,350)),(sb+.3,(186,350)),(sb+.9,(236,400))];pos=P[-1][1]
+    for (a,p),(b,q) in zip(P,P[1:]):
+        if a<=t<=b:u=ez(t,a,b);pos=(lerp(p[0],q[0],u),lerp(p[1],q[1],u));break
+    if t>t0:sp(c,HAND,pos[0],pos[1]+(3 if any(abs(t-q)<.07 for q in(lk,sb)) else 0),2)
 # ---------- 7 pick your home
 WO=[(f['properties']['name'],np.array(r[0])) for f in json.load(open('world.json'))['features'] for r in (f['geometry']['coordinates'] if f['geometry']['type']=='MultiPolygon' else [f['geometry']['coordinates']])]
 WO=[(n,np.stack([np.where(r[:,0]<0,r[:,0]+360,r[:,0]),r[:,1]],-1) if np.ptp(r[:,0])>300 else r) for n,r in WO if len(r)>10 and n!='Antarctica']
@@ -292,7 +308,7 @@ def s7(c,t):
             for q in(-1,1):R(c,x+s*14-(5 if s>0 else 0),y+q*14,6,2,WH);R(c,x+s*14,y+q*14-(5 if q>0 else 0),2,6,WH)
     tx(c,'SELECT HOME',135,46,16,WH);tx(c,nm,135,68,24,YE)
     R(c,22,306,226,24,K);R(c,24,308,222,20,hx('3d2a55'));tx(c,'#1 AT: '+'?'*(1+int(t*5)%3)+('_' if int(t*4)%2 else ''),40,314,8,WH,0,sh=None)
-    roster(c,t,376,lambda k:1)
+    roster(c,t,404,lambda k:1);buttons(c,t,a+.35)
 S=[s0,s1,s2,s3,s4,s5,s6,s7]
 def caps(c,t):
     cur=None
@@ -300,7 +316,7 @@ def caps(c,t):
         for q,s in r['cap']:
             if q<=t<=r['e']+.15:cur=(q,s)
     if cur:
-        q,s=cur;z=min(94,94*960/width(c,s,94,PX));u=.9+.1*back((t-q)/.12);c.save();c.translate(540,1462 if t<L[1]-.12 or t>=L[7]-.12 else 1556 if t>=L[6]-.12 else 1508);c.scale(u,u);text(c,s,0,0,z,(1,1,1),PX,stroke=22,sc=K);c.restore()
+        q,s=cur;z=min(94,94*960/width(c,s,94,PX));u=.9+.1*back((t-q)/.12);c.save();c.translate(540,1462 if t<L[1]-.12 else 1556 if t>=L[6]-.12 else 1508);c.scale(u,u);text(c,s,0,0,z,(1,1,1),PX,stroke=22,sc=K);c.restore()
 def frame(t):
     i=max(k for k in range(8) if t>=(L[k]-.12 if k else 0) );s=C.ImageSurface(C.FORMAT_RGB24,w,h);c=C.Context(s);c.set_antialias(C.ANTIALIAS_NONE);S[i](c,t)
     d=t-(L[i]-.12) if i else 9 # block wipe
@@ -312,4 +328,4 @@ def frame(t):
     s,c=surf(im);caps(c,t);return out(s)
 if __name__=='__main__':
     import shutil
-    main(frame,DUR,'states1',lambda p:shutil.copy('states1_fx.wav',p))
+    main(frame,DUR,'states1'+('' if CTA=='SUBSCRIBE' else '_fb'),lambda p:shutil.copy('states1_fx.wav',p))
