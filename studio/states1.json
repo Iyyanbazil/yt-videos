@@ -1,7 +1,7 @@
 [
 {
 "t": 0.12,
-"e": 2.099,
+"e": 2.257,
 "text": "Every state is #1 at something.",
 "cap": [
 [
@@ -9,7 +9,7 @@
 "Every state is"
 ],
 [
-0.94,
+1.03,
 "#1 at something."
 ]
 ],
@@ -23,450 +23,450 @@
 "state"
 ],
 [
-0.78,
+0.87,
 "is"
 ],
 [
-0.94,
+1.03,
 "number"
 ],
 [
-1.17,
+1.27,
 "one"
 ],
 [
-1.46,
+1.6,
 "at"
 ],
 [
-1.59,
+1.74,
 "something"
 ]
 ]
 },
 {
-"t": 2.199,
-"e": 6.003,
+"t": 2.357,
+"e": 6.522,
 "text": "Georgia? Not peaches. Peanuts. More than half of America's crop.",
 "cap": [
 [
-2.209,
+2.357,
 "Georgia?"
 ],
 [
-2.739,
+2.967,
 "Not peaches."
 ],
 [
-3.549,
+3.837,
 "Peanuts."
 ],
 [
-4.439,
+4.837,
 "More than half"
 ],
 [
-4.989,
+5.457,
 "of America's crop."
 ]
 ],
 "w": [
 [
-2.21,
+2.36,
 "georgia"
 ],
 [
-2.74,
+2.97,
 "not"
 ],
 [
-3.02,
+3.26,
 "peaches(2)"
 ],
 [
-3.55,
+3.84,
 "peanuts"
 ],
 [
-4.44,
+4.84,
 "more"
 ],
 [
-4.6,
+5.0,
 "than(2)"
 ],
 [
-4.72,
+5.13,
 "half"
 ],
 [
-4.99,
+5.46,
 "of"
 ],
 [
-5.08,
+5.55,
 "america's(2)"
 ],
 [
-5.54,
+6.02,
 "crop"
 ]
 ]
 },
 {
-"t": 6.183,
-"e": 8.627,
+"t": 6.702,
+"e": 9.231,
 "text": "Flattest state? Not Kansas. It's Florida.",
 "cap": [
 [
-6.183,
+6.702,
 "Flattest state?"
 ],
 [
-7.083,
+7.622,
 "Not Kansas."
 ],
 [
-7.803,
+8.372,
 "It's Florida."
 ]
 ],
 "w": [
 [
-6.18,
+6.7,
 "flat"
 ],
 [
-6.42,
+6.94,
 "test"
 ],
 [
-6.58,
+7.1,
 "state"
 ],
 [
-7.08,
+7.62,
 "not"
 ],
 [
-7.3,
+7.84,
 "kansas"
 ],
 [
-7.8,
+8.37,
 "it's"
 ],
 [
-7.98,
+8.56,
 "florida"
 ]
 ]
 },
 {
-"t": 8.827,
-"e": 11.087,
+"t": 9.431,
+"e": 11.861,
 "text": "The honey champion? Chilly North Dakota.",
 "cap": [
 [
-8.807,
+9.411,
 "The honey champion?"
 ],
 [
-9.937,
+10.671,
 "Chilly North Dakota."
 ]
 ],
 "w": [
 [
-8.81,
+9.41,
 "the"
 ],
 [
-8.88,
+9.48,
 "honey"
 ],
 [
-9.14,
+9.78,
 "champion"
 ],
 [
-9.94,
+10.67,
 "chilly"
 ],
 [
-10.25,
+10.97,
 "north"
 ],
 [
-10.55,
+11.26,
 "dakota"
 ]
 ]
 },
 {
-"t": 11.287,
-"e": 13.879,
+"t": 12.061,
+"e": 14.842,
 "text": "Kentucky hides the longest known cave on Earth.",
 "cap": [
 [
-11.287,
+12.061,
 "Kentucky hides the"
 ],
 [
-12.287,
+13.111,
 "longest known cave"
 ],
 [
-13.357,
+14.231,
 "on Earth."
 ]
 ],
 "w": [
 [
-11.29,
+12.06,
 "kentucky"
 ],
 [
-11.77,
+12.59,
 "hides"
 ],
 [
-12.21,
+13.03,
 "the"
 ],
 [
-12.29,
+13.11,
 "longest(2)"
 ],
 [
-12.79,
+13.64,
 "known"
 ],
 [
-13.05,
+13.9,
 "cave"
 ],
 [
-13.36,
+14.23,
 "on(2)"
 ],
 [
-13.5,
+14.37,
 "earth"
 ]
 ]
 },
 {
-"t": 14.079,
-"e": 18.289,
+"t": 15.042,
+"e": 19.531,
 "text": "Wyoming? Geysers. Yellowstone alone has over half of the world's.",
 "cap": [
 [
-14.079,
+15.042,
 "Wyoming?"
 ],
 [
-14.879,
+15.912,
 "Geysers."
 ],
 [
-15.799,
+16.912,
 "Yellowstone alone has"
 ],
 [
-17.109,
+18.252,
 "over half of"
 ],
 [
-17.679,
+18.862,
 "the world's."
 ]
 ],
 "w": [
 [
-14.08,
+15.04,
 "wyoming"
 ],
 [
-14.88,
+15.91,
 "geysers"
 ],
 [
-15.8,
+16.91,
 "yellowstone"
 ],
 [
-16.49,
+17.6,
 "alone"
 ],
 [
-16.9,
+18.03,
 "has"
 ],
 [
-17.11,
+18.25,
 "over"
 ],
 [
-17.29,
+18.42,
 "half"
 ],
 [
-17.61,
+18.77,
 "of"
 ],
 [
-17.68,
+18.86,
 "the"
 ],
 [
-17.74,
+18.92,
 "world's"
 ]
 ]
 },
 {
-"t": 18.489,
-"e": 23.96,
+"t": 19.731,
+"e": 25.521,
 "text": "And Colorado is so high, its lowest point beats the highest point of 18 other states.",
 "cap": [
 [
-18.479,
+19.731,
 "And Colorado is"
 ],
 [
-19.349,
+20.661,
 "so high,"
 ],
 [
-20.459,
+21.871,
 "its lowest point"
 ],
 [
-21.369,
+22.801,
 "beats the highest"
 ],
 [
-22.289,
+23.761,
 "point of 18"
 ],
 [
-23.219,
+24.751,
 "other states."
 ]
 ],
 "w": [
 [
-18.48,
+19.73,
 "and"
 ],
 [
-18.57,
+19.82,
 "colorado"
 ],
 [
-19.28,
+20.59,
 "is"
 ],
 [
-19.35,
+20.66,
 "so"
 ],
 [
-19.62,
+20.93,
 "high"
 ],
 [
-20.46,
+21.87,
 "its"
 ],
 [
-20.64,
+22.05,
 "lowest"
 ],
 [
-21.06,
+22.47,
 "point"
 ],
 [
-21.37,
+22.8,
 "beats"
 ],
 [
-21.67,
+23.13,
 "the"
 ],
 [
-21.76,
+23.22,
 "highest"
 ],
 [
-22.29,
+23.76,
 "point"
 ],
 [
-22.66,
+24.16,
 "of"
 ],
 [
-22.82,
+24.32,
 "eighteen"
 ],
 [
-23.22,
+24.75,
 "other"
 ],
 [
-23.41,
+24.97,
 "states"
 ]
 ]
 },
 {
-"t": 24.26,
-"e": 25.839,
+"t": 25.821,
+"e": 27.531,
 "text": "So, what's your home #1 at?",
 "cap": [
 [
-24.27,
+25.831,
 "So,"
 ],
 [
-24.48,
+26.091,
 "what's your home"
 ],
 [
-25.08,
+26.701,
 "#1 at?"
 ]
 ],
 "w": [
 [
-24.27,
+25.83,
 "so"
 ],
 [
-24.48,
+26.09,
 "what's"
 ],
 [
-24.71,
+26.33,
 "your(2)"
 ],
 [
-24.82,
+26.44,
 "home"
 ],
 [
-25.08,
+26.7,
 "number"
 ],
 [
-25.29,
+26.93,
 "one"
 ],
 [
-25.61,
+27.25,
 "at"
 ]
 ]

@@ -51,3 +51,4 @@ Run notes
   PROBLEM: Buffer refused the YouTube post. Buffer's help page says automatic YouTube Shorts are unavailable on the free plan for now, with no end date. Used Metricool as the fallback. See Publishing plan. Facebook through Buffer still works, and the 30 December reel was published.
 - 31 Dec 2026, later: the user sent Studio screenshots for Closest to Africa. Numbers are in STATS.csv and LEARNINGS.md.
 - 31 Dec 2026, later: the user asked for more creativity, no two Shorts alike, and a like and subscribe animation. Added both rules to PLAYBOOK.md. Remade the 3 January Short with pixel buttons and a clicking hand (27.4 s): day-07b for YouTube, day-07b-facebook with FOLLOW for the Facebook reel. The 31 Dec, 1 Jan and 2 Jan Shorts were left as they are.
+- 31 Dec 2026, later: the user found the 3 January Short a little too fast. Narration speed 1.15 to 1.05, now 29.1 s. Files are day-07c (YouTube) and day-07c-facebook.
