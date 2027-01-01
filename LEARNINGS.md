@@ -39,7 +39,7 @@ None yet. First one is due 4 January 2027.
 - About 15 hours old, 38 s: 1.2K views (rounded by Studio, STATS.csv has 1200), 64.1% stayed to watch (best so far), 35.9% swiped away, 9 likes, 0 subscribers, 5.1 watch hours. 98% Shorts feed, 1% search.
 - Stayed to watch so far: Pheasant Island 64.1%, Closest to Africa 62.2%, Superpowers 61.0%, Maya 36.6%. Three different looks and formats passed 60%, so the shared part is likely the opening: the real place on screen at once with one simple, surprising claim. Maya is the only one that opened on a screen mock-up.
 - Pattern to work on: Pheasant Island and Closest to Africa got nearly all their views in about the first 2 to 2.5 hours, then went flat near 1.2K to 1.3K. The first audience likes them, but YouTube has not pushed them further. Possible levers to test one at a time: more watching to the end (shorter, tighter, an ending that loops into the start), and more shares and comments.
-- Subscribers are still 0 from all four new Shorts. The 3 January Short is the first with the like and subscribe animation.
+- Subscribers went from 13 to 14 on 31 December 2026 (noticed by the user, confirmed in Metricool). Each video page the user has sent shows 0, so the source is not known yet. Count 14 as the baseline before the 3 January Short, the first with the like and subscribe animation.
 
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
