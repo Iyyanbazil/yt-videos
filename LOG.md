@@ -64,3 +64,4 @@ Run notes
   Rules check: original characters, clearly animated, so no AI label. Title and facts match. The weekly YouTube rules search is due 3 January. YouTube Studio notices cannot be seen from here.
   Buffer refused the YouTube post again (free plan), so YouTube is in Metricool. Facebook is in Buffer. The Pheasant Island reel was published, and no post shows an error.
   Metricool January count: 4 Shorts plus 12 planned long videos = 16 of 20. Four Shorts left, which covers 5 to 8 January US Eastern. From 9 January the daily YouTube Short has no free automatic route unless Buffer's block ends or the user chooses another way. User told on 1 January.
+- 1 Jan 2027, later: the user suggested army rankings, comparisons, war scenarios and population as topics in the same concept. Ideas are in BACKLOG.md and the limits for them in PLAYBOOK.md.
