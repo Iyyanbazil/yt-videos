@@ -35,6 +35,12 @@ None yet. First one is due 4 January 2027.
 - The quiz format is strong once. Use it again with a new place and look before calling it a series.
 - Still 0 subscribers from all three. Next thing to test: one honest reason to subscribe in a Short that has a real follow-up.
 
+# Pheasant Island, Studio screenshots from the user, 1 January 2027, 12:54 Karachi
+- About 15 hours old, 38 s: 1.2K views (rounded by Studio, STATS.csv has 1200), 64.1% stayed to watch (best so far), 35.9% swiped away, 9 likes, 0 subscribers, 5.1 watch hours. 98% Shorts feed, 1% search.
+- Stayed to watch so far: Pheasant Island 64.1%, Closest to Africa 62.2%, Superpowers 61.0%, Maya 36.6%. Three different looks and formats passed 60%, so the shared part is likely the opening: the real place on screen at once with one simple, surprising claim. Maya is the only one that opened on a screen mock-up.
+- Pattern to work on: Pheasant Island and Closest to Africa got nearly all their views in about the first 2 to 2.5 hours, then went flat near 1.2K to 1.3K. The first audience likes them, but YouTube has not pushed them further. Possible levers to test one at a time: more watching to the end (shorter, tighter, an ending that loops into the start), and more shares and comments.
+- Subscribers are still 0 from all four new Shorts. The 3 January Short is the first with the like and subscribe animation.
+
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
 - "Why almost nobody lives in ...": Middle of USA 1.3M views in a month (channel with 25K subscribers, 536x), Western Australia 1.5M (same channel), Northern California 209K (809 subscribers, 815x), Alaska 129K (355 subscribers), Wyoming 50K (3.5K subscribers, 101x).
