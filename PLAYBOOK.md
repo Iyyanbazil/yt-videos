@@ -124,7 +124,7 @@ The user asked for this on 29 December 2026. YouTube's monetization page bars ma
 The user confirmed on 29 December 2026: stay in one niche, geography told with animated maps (places, borders, why people live where they do, land and history behind a map). Do not drift into general facts, news or other subjects. Variety means style and story format, not subject.
 
 ### Army, war, population and comparison topics (the user suggested these on 1 January 2027)
-- Allowed as geography: the map must explain the answer. Use them as part of the weekly mix and compare their results with the other topics.
+- Allowed as geography: the map must explain the answer. These are optional ideas, not a quota (user, 1 January 2027): use one only when it looks like the strongest choice for that day. Try population and comparison first, and drop any type that does worse than the other topics.
 - Army rankings: use one clear measure, such as active troops, name the source and year on screen, and say when figures are estimates. Never call one army "the strongest" as fact.
 - War scenarios: past wars, or how terrain protects a place, with no named attacker. No current wars, no "who would win" between real rivals, no disputed territory, no injuries or deaths shown, no glorifying. Draw symbols, arrows and terrain. This keeps the videos within the existing never list and safer for ads.
 
