@@ -41,6 +41,13 @@ None yet. First one is due 4 January 2027.
 - Pattern to work on: Pheasant Island and Closest to Africa got nearly all their views in about the first 2 to 2.5 hours, then went flat near 1.2K to 1.3K. The first audience likes them, but YouTube has not pushed them further. Possible levers to test one at a time: more watching to the end (shorter, tighter, an ending that loops into the start), and more shares and comments.
 - Subscribers went from 13 to 14 on 31 December 2026 (noticed by the user, confirmed in Metricool). Each video page the user has sent shows 0, so the source is not known yet. Count 14 as the baseline before the 3 January Short, the first with the like and subscribe animation.
 
+# 1 January 2027, vidIQ, Buffer and Metricool
+- Superpowers: 65.5% watched, 1,400 views (860 engaged), 12 likes, 2 comments, 0 shares. Almost no change since 30 December, so it has stopped growing.
+- Lost Maya city: first percent watched, 61.8% (24 s of 40 s), 322 views (122 engaged), 8 likes, 0 shares. Those who stayed watched about as much as on Superpowers, while only 36.6% stayed in Studio. Early sign, two videos only: the opening lost viewers, not the story. This supports the opening rule.
+- Closest to Africa: 1,403 views and 2 comments after about 23 hours (Buffer), up from about 1.3K at 16 hours, so it is flat too.
+- Shares are 0 on both videos with data. Something worth sending to a friend is the next thing to try. The 4 January Short tests humor and a UK, US and Australia comparison.
+- Closest to Africa and Pheasant Island are not complete in vidIQ yet, so no percent watched. Metricool still has no single-video rows.
+
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
 - "Why almost nobody lives in ...": Middle of USA 1.3M views in a month (channel with 25K subscribers, 536x), Western Australia 1.5M (same channel), Northern California 209K (809 subscribers, 815x), Alaska 129K (355 subscribers), Wyoming 50K (3.5K subscribers, 101x).
@@ -57,5 +64,6 @@ These are the winners only, so they show demand, not a guarantee. Breakout means
 
 # Facebook page Animio (keep separate from YouTube, numbers from Buffer)
 - 31 December 2026, 14:06 Karachi: Closest to Africa reel, about 16 hours old: shown 286 times, 249 people reached, 1 reaction, 0 comments, 0 shares, 1 click. YouTube had about 1.3K views at the same age. One reel only, so no conclusion.
+- 1 January 2027, 13:06 Karachi: Closest to Africa reel shown 291 times, 254 reached (only 5 more than a day earlier). Pheasant Island reel, about 15 hours old: shown 266 times, 243 reached, 0 reactions. Both got one small push of about 250 people on the first day, then stopped.
 - Older reels on the page (October and November, 14 of them): two makeovers reached 1,558 and 1,083 people, five reached about 210 to 280, seven reached 10 or fewer. The new reel is already among the better ones.
 - Buffer refreshes these about once a day. Read them each run with list_posts and includeMetrics.

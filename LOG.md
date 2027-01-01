@@ -7,6 +7,7 @@
 | 2027-01-02 02:00 (1 Jan 16:00 US Eastern, slot B) | Short | Whittier, Alaska (one-building town) | The Alaska Town Where Almost Everyone Lives in One Building | 491684498 |
 | 2027-01-03 05:00 (2 Jan 19:00 US Eastern, slot C) | Short | Ship staircase to Lake Superior (Seaway locks) | How Ocean Ships Climb 600 Feet to Reach Minnesota | 493709092 |
 | 2027-01-03 22:00 (3 Jan 12:00 US Eastern, slot A) | Short | Every US state is number 1 at something (6 states) | Every US State Is #1 at Something. Did You Know These 6? | YouTube: Metricool 495783275 (uuid 5478098501943574875). Facebook reel: Buffer 6b3616e80ddb17bb3e527020 |
+| 2027-01-05 02:00 (4 Jan 16:00 US Eastern, slot B) | Short | Farthest from the sea: UK, Australia, US, China | How Far Can You Get From the Sea? UK vs Australia vs USA | YouTube: Metricool 497432152 (uuid 3992627007247567425). Facebook reel: Buffer 6b37696b4ded4d9c91d90719 |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
@@ -52,3 +53,14 @@ Run notes
 - 31 Dec 2026, later: the user sent Studio screenshots for Closest to Africa. Numbers are in STATS.csv and LEARNINGS.md.
 - 31 Dec 2026, later: the user asked for more creativity, no two Shorts alike, and a like and subscribe animation. Added both rules to PLAYBOOK.md. Remade the 3 January Short with pixel buttons and a clicking hand (27.4 s): day-07b for YouTube, day-07b-facebook with FOLLOW for the Facebook reel. The 31 Dec, 1 Jan and 2 Jan Shorts were left as they are.
 - 31 Dec 2026, later: the user found the 3 January Short a little too fast. Narration speed 1.15 to 1.05, now 29.1 s. Files are day-07c (YouTube) and day-07c-facebook.
+
+4 Jan sources: Wikipedia (Coton in the Elms: Church Flatts Farm is the Ordnance Survey's farthest point from the sea, 70 mi / 113 km, measured at mean low water) and ordnancesurvey.co.uk (farm location); atlasandboots.com (Australia about 570 mi / 920 km near Papunya; South Dakota about 1,650 km / 1,024 mi near Allen); sites.google.com/site/polesofinaccessibility (Garcia-Castellanos and Lombardo 2007: two points in Xinjiang at 2,510 and 2,514 km, replacing the older 2,648 km); bto.org Urban Gull Survey (gulls breeding on roofs, sometimes far inland); audubon.org (Franklin's gull nests on prairie marshes of the northern Great Plains). Own check on Natural Earth data: Britain 70 mi, Australia 578, US 1,018, Xinjiang about 1,539, so all four agree.
+- 1 Jan 2027: 1, 2 and 3 Jan were already scheduled, so made one Short for 4 January (slot B, the slot awake in the UK, US and Australia).
+  Creative idea: a walking cone of fries runs from a seagull through four countries, and a billboard draws the real circle that touches the coast. The joke ending is also a true fact: gulls live inland too.
+  Learning used: a moving subject and one simple question in the first 2 seconds. First Short built for the UK, US and Australia together.
+  Style: animated cartoon scene (comic book). Format: "what if you ran it" chase with a comparison. Surf-rock music, white comic captions, joke ending, 28.4 s.
+  Improved today: ending. A real twist plus a gull that lands on the like and subscribe signs, instead of a closing question. Self-score: hook 5, clarity 4, variety 5, motion 5, ending 5.
+  Reusable: studio/gull_geo.py makes maps where a circle is a true distance; studio/gull_audio.py has plucked guitar and cartoon sounds.
+  Rules check: original characters, clearly animated, so no AI label. Title and facts match. The weekly YouTube rules search is due 3 January. YouTube Studio notices cannot be seen from here.
+  Buffer refused the YouTube post again (free plan), so YouTube is in Metricool. Facebook is in Buffer. The Pheasant Island reel was published, and no post shows an error.
+  Metricool January count: 4 Shorts plus 12 planned long videos = 16 of 20. Four Shorts left, which covers 5 to 8 January US Eastern. From 9 January the daily YouTube Short has no free automatic route unless Buffer's block ends or the user chooses another way. User told on 1 January.

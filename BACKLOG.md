@@ -3,7 +3,6 @@
 - Why almost nobody lives in most of Australia (early January, good for the main three)
 - How big Australia really is laid over the US and Europe
 - UK, Great Britain and England: what is the difference, on one map
-- The UK place that is farthest from the sea, and how close it really is
 - US, UK and Australia: which places share a name, and which came first
 - Countries that changed their names, and why
 - The shortest border on Earth
