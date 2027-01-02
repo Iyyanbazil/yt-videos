@@ -48,6 +48,14 @@ None yet. First one is due 4 January 2027.
 - Shares are 0 on both videos with data. Something worth sending to a friend is the next thing to try. The 4 January Short tests humor and a UK, US and Australia comparison.
 - Closest to Africa and Pheasant Island are not complete in vidIQ yet, so no percent watched. Metricool still has no single-video rows.
 
+# 2 January 2027, vidIQ, Buffer and Metricool
+- Percent watched is nearly the same for all three Shorts with data: Superpowers 65.4% (25 s), Lost Maya city 62.1% (40 s), Closest to Africa 62.0% (first number, 24 s of 40 s). Views differ by four times (1,406, 345 and 1,389), so the opening seconds, not the middle, look like what separates them. Three videos only.
+- Length so far: the 40 s Shorts hold about as large a share as the 25 s one, so there is no sign yet that 40 s is too long.
+- Closest to Africa reached 1,481 views and 3 comments (Buffer). Pheasant Island is at 1,251 after about 30 hours, so it is flat.
+- Whittier (slot B, Friday): 196 views and 5 likes about 2 hours after publishing. Too early to judge, and one video says nothing about slot B.
+- Shares are still 0 on all three. The 5 January Short has two lines made for sharing.
+- Subscribers 14. Metricool still has no rows for single videos, countries or traffic sources. The first 7-day verdict is due 4 January.
+
 # What works for other map channels (vidIQ breakout search, 29 December 2026)
 These are the winners only, so they show demand, not a guarantee. Breakout means views against that channel's usual video.
 - "Why almost nobody lives in ...": Middle of USA 1.3M views in a month (channel with 25K subscribers, 536x), Western Australia 1.5M (same channel), Northern California 209K (809 subscribers, 815x), Alaska 129K (355 subscribers), Wyoming 50K (3.5K subscribers, 101x).
@@ -67,3 +75,4 @@ These are the winners only, so they show demand, not a guarantee. Breakout means
 - 1 January 2027, 13:06 Karachi: Closest to Africa reel shown 291 times, 254 reached (only 5 more than a day earlier). Pheasant Island reel, about 15 hours old: shown 266 times, 243 reached, 0 reactions. Both got one small push of about 250 people on the first day, then stopped.
 - Older reels on the page (October and November, 14 of them): two makeovers reached 1,558 and 1,083 people, five reached about 210 to 280, seven reached 10 or fewer. The new reel is already among the better ones.
 - Buffer refreshes these about once a day. Read them each run with list_posts and includeMetrics.
+- 2 January 2027, 12:06 Karachi: Whittier reel, about 10 hours old: shown 315 times, 276 reached, 1 reaction, the best first push of the three reels. Closest to Africa 293 shown, 255 reached. Pheasant Island 267 shown, 244 reached, 1 reaction. All three stop near 250 people, 0 shares.

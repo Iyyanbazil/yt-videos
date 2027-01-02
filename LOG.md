@@ -8,6 +8,7 @@
 | 2027-01-03 05:00 (2 Jan 19:00 US Eastern, slot C) | Short | Ship staircase to Lake Superior (Seaway locks) | How Ocean Ships Climb 600 Feet to Reach Minnesota | 493709092 |
 | 2027-01-03 22:00 (3 Jan 12:00 US Eastern, slot A) | Short | Every US state is number 1 at something (6 states) | Every US State Is #1 at Something. Did You Know These 6? | YouTube: Metricool 495783275 (uuid 5478098501943574875). Facebook reel: Buffer 6b3616e80ddb17bb3e527020 |
 | 2027-01-05 02:00 (4 Jan 16:00 US Eastern, slot B) | Short | Farthest from the sea: UK, Australia, US, China | How Far Can You Get From the Sea? UK vs Australia vs USA | YouTube: Metricool 497432152 (uuid 3992627007247567425). Facebook reel: Buffer 6b37696b4ded4d9c91d90719 |
+| 2027-01-06 05:00 (5 Jan 19:00 US Eastern, slot C) | Short | Very remote Australia (how empty it is) | How Many People Live in the Dark Part of Australia? | YouTube: Metricool 499110247 (uuid 2606851535159184970). Facebook reel: Buffer 6b38bb23392b2fb2d32cb82d |
 
 Day 1 sources: worldatlas.com (lakes), iflscience.com (Swiss shelters), oecd.org (Iceland), usgs.gov (Chile copper), CIA World Factbook (airports).
 
@@ -65,3 +66,17 @@ Run notes
   Buffer refused the YouTube post again (free plan), so YouTube is in Metricool. Facebook is in Buffer. The Pheasant Island reel was published, and no post shows an error.
   Metricool January count: 4 Shorts plus 12 planned long videos = 16 of 20. Four Shorts left, which covers 5 to 8 January US Eastern. From 9 January the daily YouTube Short has no free automatic route unless Buffer's block ends or the user chooses another way. User told on 1 January.
 - 1 Jan 2027, later: the user suggested army rankings, comparisons, war scenarios and population as topics in the same concept. Ideas are in BACKLOG.md and the limits for them in PLAYBOOK.md.
+
+5 Jan sources: ABS remoteness areas, 2016 boundaries (absmapsdata package; area column adds up to 5,707,643 of 7,687,870 sq km, 74.2%); ruralhealth.org.au Snapshot 2025 (ABS, 2023: very remote 198,024 of 26.65 million); brilliantmaps.com shows 243,000 (0.9%) for the same kind of area, source year unclear, so the official yearly estimate is used and named on screen; europa.eu (EU about 4 million sq km; own check on Natural Earth 4.11 million in Europe, 4.2 with overseas parts); Wikipedia (Melbourne Cricket Ground 100,024); dcceew.gov.au (70% of Australia arid or semi-arid); noaa.gov (80 percent of Americans cannot see the Milky Way, 2016).
+- 2 Jan 2027: 2, 3 and 4 Jan were already scheduled, so made one Short for 5 January (slot C, awake in Australia, 11 AM in Sydney).
+  Creative idea: the map itself is the night. Real town lights glow, the EU breaks into 4,094 squares that pour into the dark area and leave room over, the whole population flies into two stadiums, then the camera falls into one lonely light and looks up at the Milky Way.
+  Learning used: real place moving in the first frame and one simple question, as in the three Shorts above 60% stayed. Two lines made for sharing (bigger than the EU, fits in two stadiums), because shares are still 0.
+  Style: night map with lights, then a silhouette night scene. Format: quiz (last used 30 Dec) with a new world, palette, music and ending. Glowing sign captions, slow night-drive music, statement ending, 28.9 s.
+  Improved today: map detail and motion. The dark area is the official boundary, not a guess. Self-score: hook 5, clarity 5, variety 4, motion 5, ending 4.
+  Like and subscribe: star constellations that draw a thumb and a button (FOLLOW in the Facebook file).
+  Reusable: studio/dark.py has a tilting map camera (homo, proj), light pillars and dots that pour from one shape into another; dark_geo.npz has the map data.
+  Fixed: mix.sh used to stop the sound when the narration ended, so a silent ending was possible. It now keeps the music to the last frame. The 3 January Short has about 1 second without sound at the very end because of this; left as it is.
+  Rules check (weekly search done today): YouTube still asks for a label only on realistic altered content and exempts clearly unrealistic animation. This video is clearly drawn, so no AI label. Next weekly check 9 January. YouTube Studio notices cannot be seen from here.
+  Buffer refused the YouTube post again (free plan), so YouTube is in Metricool and Facebook in Buffer. No post shows an error, and the Whittier Short and reel were published.
+  Metricool January count: 5 Shorts plus 12 planned long videos = 17 of 20. Three Shorts left: 6, 7 and 8 January US Eastern.
+  No long video today (Saturday). The first is due on Monday 4 January at 12:00 US Eastern, because that day's Short is in slot B.
