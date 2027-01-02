@@ -1,0 +1,544 @@
+[
+{
+"t": 0.12,
+"e": 2.723,
+"text": "How many people live in the dark part of Australia?",
+"cap": [
+[
+0.12,
+"How many people"
+],
+[
+0.82,
+"live in the"
+],
+[
+1.3,
+"dark part of"
+],
+[
+2.07,
+"Australia?"
+]
+],
+"w": [
+[
+0.12,
+"how"
+],
+[
+0.21,
+"many"
+],
+[
+0.44,
+"people"
+],
+[
+0.82,
+"live(2)"
+],
+[
+1.13,
+"in"
+],
+[
+1.22,
+"the"
+],
+[
+1.3,
+"dark"
+],
+[
+1.71,
+"part"
+],
+[
+1.97,
+"of"
+],
+[
+2.07,
+"australia"
+]
+]
+},
+{
+"t": 2.883,
+"e": 4.927,
+"text": "It covers three quarters of the country.",
+"cap": [
+[
+2.873,
+"It covers three"
+],
+[
+3.673,
+"quarters of the"
+],
+[
+4.383,
+"country."
+]
+],
+"w": [
+[
+2.87,
+"it"
+],
+[
+2.97,
+"covers"
+],
+[
+3.37,
+"three"
+],
+[
+3.67,
+"quarters"
+],
+[
+4.22,
+"of"
+],
+[
+4.3,
+"the"
+],
+[
+4.38,
+"country"
+]
+]
+},
+{
+"t": 5.067,
+"e": 7.303,
+"text": "That's bigger than the whole European Union.",
+"cap": [
+[
+5.057,
+"That's bigger than"
+],
+[
+5.727,
+"the whole European"
+],
+[
+6.857,
+"Union."
+]
+],
+"w": [
+[
+5.06,
+"that's"
+],
+[
+5.26,
+"bigger"
+],
+[
+5.59,
+"than(2)"
+],
+[
+5.73,
+"the"
+],
+[
+5.79,
+"whole"
+],
+[
+6.24,
+"european"
+],
+[
+6.86,
+"union"
+]
+]
+},
+{
+"t": 7.603,
+"e": 9.491,
+"text": "So, 10 million? 1 million?",
+"cap": [
+[
+7.613,
+"So,"
+],
+[
+7.883,
+"10 million?"
+],
+[
+8.823,
+"1 million?"
+]
+],
+"w": [
+[
+7.61,
+"so"
+],
+[
+7.88,
+"ten"
+],
+[
+8.16,
+"million"
+],
+[
+8.82,
+"one"
+],
+[
+9.07,
+"million"
+]
+]
+},
+{
+"t": 9.71,
+"e": 12.069,
+"text": "Nope. Only about 200,000.",
+"cap": [
+[
+9.72,
+"Nope."
+],
+[
+10.22,
+"Only about 200,000."
+]
+],
+"w": [
+[
+9.72,
+"nope"
+],
+[
+10.22,
+"only"
+],
+[
+10.54,
+"about"
+],
+[
+10.84,
+"two"
+],
+[
+11.08,
+"hundred(2)"
+],
+[
+11.43,
+"thousand"
+]
+]
+},
+{
+"t": 12.269,
+"e": 14.582,
+"text": "They would all fit inside two full stadiums.",
+"cap": [
+[
+12.259,
+"They would all"
+],
+[
+12.649,
+"fit inside two"
+],
+[
+13.609,
+"full stadiums."
+]
+],
+"w": [
+[
+12.26,
+"they"
+],
+[
+12.33,
+"would"
+],
+[
+12.47,
+"all"
+],
+[
+12.65,
+"fit"
+],
+[
+12.9,
+"inside"
+],
+[
+13.42,
+"two"
+],
+[
+13.61,
+"full"
+],
+[
+13.83,
+"stadiums"
+]
+]
+},
+{
+"t": 14.832,
+"e": 17.664,
+"text": "The main reason? Most of it is just too dry.",
+"cap": [
+[
+14.812,
+"The main reason?"
+],
+[
+16.092,
+"Most of it"
+],
+[
+16.572,
+"is just too"
+],
+[
+17.192,
+"dry."
+]
+],
+"w": [
+[
+14.81,
+"the"
+],
+[
+14.88,
+"main"
+],
+[
+15.26,
+"reason"
+],
+[
+16.09,
+"most"
+],
+[
+16.38,
+"of"
+],
+[
+16.47,
+"it"
+],
+[
+16.57,
+"is"
+],
+[
+16.71,
+"just"
+],
+[
+16.99,
+"too"
+],
+[
+17.19,
+"dry"
+]
+]
+},
+{
+"t": 17.884,
+"e": 19.85,
+"text": "But go down there at night, and look up.",
+"cap": [
+[
+17.874,
+"But go down"
+],
+[
+18.484,
+"there at night,"
+],
+[
+19.214,
+"and look up."
+]
+],
+"w": [
+[
+17.87,
+"but"
+],
+[
+17.96,
+"go"
+],
+[
+18.18,
+"down"
+],
+[
+18.48,
+"there"
+],
+[
+18.68,
+"at"
+],
+[
+18.77,
+"night"
+],
+[
+19.21,
+"and"
+],
+[
+19.35,
+"look"
+],
+[
+19.56,
+"up"
+]
+]
+},
+{
+"t": 20.2,
+"e": 22.866,
+"text": "It's so dark, you can see the whole Milky Way.",
+"cap": [
+[
+20.2,
+"It's so dark,"
+],
+[
+21.23,
+"you can see"
+],
+[
+21.65,
+"the whole Milky"
+],
+[
+22.47,
+"Way."
+]
+],
+"w": [
+[
+20.2,
+"it's"
+],
+[
+20.34,
+"so"
+],
+[
+20.58,
+"dark"
+],
+[
+21.23,
+"you"
+],
+[
+21.33,
+"can(2)"
+],
+[
+21.44,
+"see"
+],
+[
+21.65,
+"the"
+],
+[
+21.73,
+"whole"
+],
+[
+22.08,
+"milky"
+],
+[
+22.47,
+"way"
+]
+]
+},
+{
+"t": 23.066,
+"e": 25.729,
+"text": "Eight in ten Americans can't see that from home.",
+"cap": [
+[
+23.076,
+"Eight in ten"
+],
+[
+23.706,
+"Americans can't see"
+],
+[
+24.916,
+"that from home."
+]
+],
+"w": [
+[
+23.08,
+"eight"
+],
+[
+23.26,
+"in"
+],
+[
+23.41,
+"ten"
+],
+[
+23.71,
+"americans(2)"
+],
+[
+24.38,
+"can't"
+],
+[
+24.71,
+"see"
+],
+[
+24.92,
+"that"
+],
+[
+25.09,
+"from"
+],
+[
+25.3,
+"home"
+]
+]
+}
+]

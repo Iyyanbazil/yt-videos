@@ -12,3 +12,5 @@ studio/*_sheet.jpg
 studio/frames/
 studio/frames_still/
 studio/*.mp4
+studio/dark_tex.npz
+studio/dark_sky.npy
